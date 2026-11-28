@@ -6,7 +6,7 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Sat, 28 Nov 2026 09:55:37 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 18:03:42 +0000</lastBuildDate>
 
 <item>
     <title><![CDATA[7 On-Device AI Patterns Worth Copying, From Reading TikTok's Android App]]></title>
@@ -21,6 +21,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://en.kou-works.jp]]></description>
     <link><![CDATA[https://en.kou-works.jp/blog/vision-maximum-aspect-ratio/]]></link>
     <guid isPermaLink="true"><![CDATA[https://en.kou-works.jp/blog/vision-maximum-aspect-ratio/]]></guid>
+    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[SwiftUI onHingeChange - Hinge Angle Effects on iPhone Duo]]></title>
+    <description><![CDATA[https://www.sagarunagar.com/blog/tags/all/]]></description>
+    <link><![CDATA[https://www.sagarunagar.com/blog/swiftui-onhingechange-iphone-duo/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.sagarunagar.com/blog/swiftui-onhingechange-iphone-duo/]]></guid>
     <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -241,22 +249,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Swift Bharat 2026 Mumbai: Day 2 Highlights, Sessions & My Experience]]></title>
-    <description><![CDATA[https://ashishkakkad.com/]]></description>
-    <link><![CDATA[https://ashishkakkad.com/2026/11/swift-bharat-2026-mumbai-day-2/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://ashishkakkad.com/2026/11/swift-bharat-2026-mumbai-day-2/]]></guid>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[SwiftUI @State Is Now a Macro in Xcode 27 - Lazy Initialization and Migration]]></title>
-    <description><![CDATA[https://www.sagarunagar.com/blog/tags/all/]]></description>
-    <link><![CDATA[https://www.sagarunagar.com/blog/swiftui-state-macro-xcode-27/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.sagarunagar.com/blog/swiftui-state-macro-xcode-27/]]></guid>
-    <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Building a Deterministic Environment… but Not for Computers]]></title>
     <description><![CDATA[https://joshholtz.com/blog/]]></description>
     <link><![CDATA[https://www.joshholtz.com/blog/2026/11/20/building-a-deterministic-environment]]></link>
@@ -321,18 +313,18 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Shipping Solo]]></title>
-    <description><![CDATA[https://www.stphndxn.com/]]></description>
-    <link><![CDATA[https://dxn.studio/blog/shipping-solo/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://dxn.studio/blog/shipping-solo/]]></guid>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Senior iOS developer interview questions and answers (2026): 15 scenarios]]></title>
     <description><![CDATA[https://salari.dev]]></description>
     <link><![CDATA[https://salari.dev/writing/senior-ios-developer-interview-questions-answers/]]></link>
     <guid isPermaLink="true"><![CDATA[https://salari.dev/writing/senior-ios-developer-interview-questions-answers/]]></guid>
+    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Shipping Solo]]></title>
+    <description><![CDATA[https://www.stphndxn.com/]]></description>
+    <link><![CDATA[https://dxn.studio/blog/shipping-solo/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://dxn.studio/blog/shipping-solo/]]></guid>
     <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -477,6 +469,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://arturgruchala.com/]]></description>
     <link><![CDATA[https://arturgruchala.com/map-not-grep/]]></link>
     <guid isPermaLink="true"><![CDATA[https://arturgruchala.com/map-not-grep/]]></guid>
+    <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[RealityBox3D]]></title>
+    <description><![CDATA[https://elkraneo.com/]]></description>
+    <link><![CDATA[https://elkraneo.com/realitybox3d/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://elkraneo.com/realitybox3d/]]></guid>
     <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
