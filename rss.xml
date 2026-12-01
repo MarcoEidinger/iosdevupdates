@@ -6,7 +6,23 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Mon, 30 Nov 2026 21:03:24 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 10:40:54 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[My click was 12 ms early, but only on MP3s]]></title>
+    <description><![CDATA[https://en.kou-works.jp]]></description>
+    <link><![CDATA[https://en.kou-works.jp/blog/mp3-click-12ms-early/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://en.kou-works.jp/blog/mp3-click-12ms-early/]]></guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[UltraMob Government Malware in the App Store]]></title>
+    <description><![CDATA[https://mjtsai.com/blog/]]></description>
+    <link><![CDATA[https://mjtsai.com/blog/2026/11/30/ultramob-government-malware-in-the-app-store/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/11/30/ultramob-government-malware-in-the-app-store/]]></guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[Best Practices for an AI iOS Engineer]]></title>
@@ -37,6 +53,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://www.sicpers.info/]]></description>
     <link><![CDATA[https://www.sicpers.info/2026/11/morning-of-theoretical-physics-ai-and-llms/]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.sicpers.info/2026/11/morning-of-theoretical-physics-ai-and-llms/]]></guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[The Loss And Rebirth Of Identity]]></title>
+    <description><![CDATA[https://build.ms]]></description>
+    <link><![CDATA[https://build.ms/2026/11/30/the-loss-and-rebirth-of-identity/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://build.ms/2026/11/30/the-loss-and-rebirth-of-identity/]]></guid>
     <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -97,6 +121,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[Give Async Work a Cooperative Deadline]]></title>
+    <description><![CDATA[https://www.theswift.dev]]></description>
+    <link><![CDATA[https://www.theswift.dev/posts/give-async-work-a-cooperative-deadline/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/give-async-work-a-cooperative-deadline/]]></guid>
+    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[How to use the Xcode 27 MCP server and agent tools]]></title>
     <description><![CDATA[https://onmyway133.com/]]></description>
     <link><![CDATA[http://onmyway133.com/posts/how-to-use-the-xcode-27-mcp-server-and-agent-tools/]]></link>
@@ -121,18 +153,18 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[A Job or a Hobby]]></title>
-    <description><![CDATA[https://padraig.org/]]></description>
-    <link><![CDATA[https://padraig.org/gamedev/2026/11/29/job-or-hobby]]></link>
-    <guid isPermaLink="true"><![CDATA[https://padraig.org/gamedev/2026/11/29/job-or-hobby]]></guid>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Mastering Sheets in SwiftUI: Every Presentation Style, With Examples]]></title>
     <description><![CDATA[https://mzeeshan.me/blog]]></description>
     <link><![CDATA[https://mzeeshan.me/blog/mastering-swiftui-sheets]]></link>
     <guid isPermaLink="true"><![CDATA[https://mzeeshan.me/blog/mastering-swiftui-sheets]]></guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[A Job or a Hobby]]></title>
+    <description><![CDATA[https://padraig.org/]]></description>
+    <link><![CDATA[https://padraig.org/gamedev/2026/11/29/job-or-hobby]]></link>
+    <guid isPermaLink="true"><![CDATA[https://padraig.org/gamedev/2026/11/29/job-or-hobby]]></guid>
     <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -161,14 +193,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Vision's maximumAspectRatio does nothing above 1.0]]></title>
-    <description><![CDATA[https://en.kou-works.jp]]></description>
-    <link><![CDATA[https://en.kou-works.jp/blog/vision-maximum-aspect-ratio/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://en.kou-works.jp/blog/vision-maximum-aspect-ratio/]]></guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[SwiftUI onHingeChange - Hinge Angle Effects on iPhone Duo]]></title>
     <description><![CDATA[https://www.sagarunagar.com/blog/tags/all/]]></description>
     <link><![CDATA[https://www.sagarunagar.com/blog/swiftui-onhingechange-iphone-duo/]]></link>
@@ -185,26 +209,10 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[iOS 27.3: Face Unlock for iPhone Duo]]></title>
-    <description><![CDATA[https://mjtsai.com/blog/]]></description>
-    <link><![CDATA[https://mjtsai.com/blog/2026/11/27/ios-27-3-face-unlock-for-iphone-duo/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/11/27/ios-27-3-face-unlock-for-iphone-duo/]]></guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Lovable app to the App Store: wrapper or native]]></title>
     <description><![CDATA[https://shahidhussain.dev/blog/]]></description>
     <link><![CDATA[https://shahidhussain.dev/blog/lovable-app-to-app-store/]]></link>
     <guid isPermaLink="true"><![CDATA[https://shahidhussain.dev/blog/lovable-app-to-app-store/]]></guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Give Your Coding Agent the Failing Xcode Test]]></title>
-    <description><![CDATA[https://www.theswift.dev]]></description>
-    <link><![CDATA[https://www.theswift.dev/posts/give-your-coding-agent-the-failing-xcode-test/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/give-your-coding-agent-the-failing-xcode-test/]]></guid>
     <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -461,14 +469,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://ivanmagda.dev]]></description>
     <link><![CDATA[https://ivanmagda.dev/posts/foundation-models-dynamic-profiles/]]></link>
     <guid isPermaLink="true"><![CDATA[https://ivanmagda.dev/posts/foundation-models-dynamic-profiles/]]></guid>
-    <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[2027 Is Going To Be A Bonkers Year For AI]]></title>
-    <description><![CDATA[https://build.ms]]></description>
-    <link><![CDATA[https://build.ms/notes/2026/11/14/2027-is-going-to-be-a-bonkers-year-for-ai/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://build.ms/notes/2026/11/14/2027-is-going-to-be-a-bonkers-year-for-ai/]]></guid>
     <pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
