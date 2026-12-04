@@ -6,13 +6,53 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Fri, 04 Dec 2026 08:57:51 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 18:59:08 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[Past and future of macOS Privacy & Security System Settings]]></title>
+    <description><![CDATA[http://lapcatsoftware.com/articles/index.html]]></description>
+    <link><![CDATA[https://lapcatsoftware.com/articles/2026/12/2.html]]></link>
+    <guid isPermaLink="true"><![CDATA[https://lapcatsoftware.com/articles/2026/12/2.html]]></guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[SwiftUI State Management: State, ObservedObject, EnvironmentObject, and When to Use Each]]></title>
+    <description><![CDATA[https://medium.com/@dkvekariya]]></description>
+    <link><![CDATA[https://dkvekariya.medium.com/swiftui-state-management-state-observedobject-environmentobject-and-when-to-use-each-d2e10ef6dc50?source=rss-6317b0b805bf------2]]></link>
+    <guid isPermaLink="true"><![CDATA[https://dkvekariya.medium.com/swiftui-state-management-state-observedobject-environmentobject-and-when-to-use-each-d2e10ef6dc50?source=rss-6317b0b805bf------2]]></guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Frostline: Snow Piles Up on Your Windows. A Little Red Plow Comes to Clear It.]]></title>
+    <description><![CDATA[https://yorben.me]]></description>
+    <link><![CDATA[https://yorben.me/frostline/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://yorben.me/frostline/]]></guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[James Bond watch party]]></title>
+    <description><![CDATA[https://holtwick.de/blog/]]></description>
+    <link><![CDATA[https://holtwick.de/blog/james-bond-watchparty]]></link>
+    <guid isPermaLink="true"><![CDATA[https://holtwick.de/blog/james-bond-watchparty]]></guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[Super C80 is Here: Inspired by an iconic classic synth]]></title>
     <description><![CDATA[https://audiokitpro.com/blog-2/]]></description>
     <link><![CDATA[https://audiokitpro.com/releasedsuperc80/]]></link>
     <guid isPermaLink="true"><![CDATA[https://audiokitpro.com/releasedsuperc80/]]></guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Why I didn't ship the on-device quiz generator]]></title>
+    <description><![CDATA[https://en.kou-works.jp]]></description>
+    <link><![CDATA[https://en.kou-works.jp/blog/on-device-quiz-generator-not-shipped/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://en.kou-works.jp/blog/on-device-quiz-generator-not-shipped/]]></guid>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -29,6 +69,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://reza-bina.com]]></description>
     <link><![CDATA[https://reza-bina.com/writing/on-device-model-business-facts/]]></link>
     <guid isPermaLink="true"><![CDATA[https://reza-bina.com/writing/on-device-model-business-facts/]]></guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Find the Translations That Still Need a Human]]></title>
+    <description><![CDATA[https://www.theswift.dev]]></description>
+    <link><![CDATA[https://www.theswift.dev/posts/review-translations-from-an-xcode-localization-export/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/review-translations-from-an-xcode-localization-export/]]></guid>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -54,30 +102,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://nilcoalescing.com/blog/SafeAreaAndContentMarginsInSwiftUI]]></link>
     <guid isPermaLink="true"><![CDATA[https://nilcoalescing.com/blog/SafeAreaAndContentMarginsInSwiftUI]]></guid>
     <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Build a Multipart Upload the Server Can Read]]></title>
-    <description><![CDATA[https://www.theswift.dev]]></description>
-    <link><![CDATA[https://www.theswift.dev/posts/build-a-multipart-upload-the-server-can-read/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/build-a-multipart-upload-the-server-can-read/]]></guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Guide: How to Dim or Hide Background Windows on a Mac]]></title>
-    <description><![CDATA[https://yorben.me]]></description>
-    <link><![CDATA[https://yorben.me/guides/dim-background-windows-mac/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://yorben.me/guides/dim-background-windows-mac/]]></guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Apple beta updates without iCloud]]></title>
-    <description><![CDATA[http://lapcatsoftware.com/articles/index.html]]></description>
-    <link><![CDATA[https://lapcatsoftware.com/articles/2026/12/1.html]]></link>
-    <guid isPermaLink="true"><![CDATA[https://lapcatsoftware.com/articles/2026/12/1.html]]></guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 <item>
@@ -117,14 +141,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://azamsharp.com/]]></description>
     <link><![CDATA[https://azamsharp.com/2026/12/01/give-your-ai-coding-agents-better-direction-with-scaffolding]]></link>
     <guid isPermaLink="true"><![CDATA[https://azamsharp.com/2026/12/01/give-your-ai-coding-agents-better-direction-with-scaffolding]]></guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[My click was 12 ms early, but only on MP3s]]></title>
-    <description><![CDATA[https://en.kou-works.jp]]></description>
-    <link><![CDATA[https://en.kou-works.jp/blog/mp3-click-12ms-early/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://en.kou-works.jp/blog/mp3-click-12ms-early/]]></guid>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -257,14 +273,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[How to Download and Install Swift on Mac]]></title>
-    <description><![CDATA[https://obelisk.club/blog]]></description>
-    <link><![CDATA[https://obelisk.club/blog/install-swift-on-mac]]></link>
-    <guid isPermaLink="true"><![CDATA[https://obelisk.club/blog/install-swift-on-mac]]></guid>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Building Cryo with agents]]></title>
     <description><![CDATA[https://rizwan.dev]]></description>
     <link><![CDATA[https://rizwan.dev/blog/2026-11-29_building-cryo-with-agents/]]></link>
@@ -277,6 +285,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://swiftyfriday.com/]]></description>
     <link><![CDATA[https://swiftyfriday.com/you-are-no-longer-blocked/]]></link>
     <guid isPermaLink="true"><![CDATA[https://swiftyfriday.com/you-are-no-longer-blocked/]]></guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[How to Download and Install Swift on Mac]]></title>
+    <description><![CDATA[https://obelisk.club/blog]]></description>
+    <link><![CDATA[https://obelisk.club/blog/install-swift-on-mac]]></link>
+    <guid isPermaLink="true"><![CDATA[https://obelisk.club/blog/install-swift-on-mac]]></guid>
     <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -457,26 +473,10 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Senior iOS developer interview questions and answers (2026): 15 scenarios]]></title>
-    <description><![CDATA[https://salari.dev]]></description>
-    <link><![CDATA[https://salari.dev/writing/senior-ios-developer-interview-questions-answers/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://salari.dev/writing/senior-ios-developer-interview-questions-answers/]]></guid>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Shipping Solo]]></title>
     <description><![CDATA[https://www.stphndxn.com/]]></description>
     <link><![CDATA[https://dxn.studio/blog/shipping-solo/]]></link>
     <guid isPermaLink="true"><![CDATA[https://dxn.studio/blog/shipping-solo/]]></guid>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[One AI feature, several models: composing on-device and cloud steps in Swift]]></title>
-    <description><![CDATA[https://juanpecatalan.com/blog/]]></description>
-    <link><![CDATA[https://juanpecatalan.com/blog/one-feature-many-models/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://juanpecatalan.com/blog/one-feature-many-models/]]></guid>
     <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
