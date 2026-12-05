@@ -6,7 +6,23 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Fri, 04 Dec 2026 18:59:08 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 02:20:24 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[Weathergraph 1.0.378]]></title>
+    <description><![CDATA[https://mjtsai.com/blog/]]></description>
+    <link><![CDATA[https://mjtsai.com/blog/2026/12/04/weathergraph-1-0-378/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/04/weathergraph-1-0-378/]]></guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Chicago Is Not Your Location]]></title>
+    <description><![CDATA[https://trevorturk.github.io]]></description>
+    <link><![CDATA[https://trevorturk.github.io/chicago-is-not-your-location]]></link>
+    <guid isPermaLink="true"><![CDATA[https://trevorturk.github.io/chicago-is-not-your-location]]></guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[Past and future of macOS Privacy & Security System Settings]]></title>
@@ -78,14 +94,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://www.theswift.dev/posts/review-translations-from-an-xcode-localization-export/]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/review-translations-from-an-xcode-localization-export/]]></guid>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[NSA Post-Quantum Cryptography Advisory]]></title>
-    <description><![CDATA[https://mjtsai.com/blog/]]></description>
-    <link><![CDATA[https://mjtsai.com/blog/2026/12/03/nsa-post-quantum-cryptography-advisory/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/03/nsa-post-quantum-cryptography-advisory/]]></guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 <item>
@@ -281,18 +289,18 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[You are no longer blocked: propose the fix instead of filing the ticket]]></title>
-    <description><![CDATA[https://swiftyfriday.com/]]></description>
-    <link><![CDATA[https://swiftyfriday.com/you-are-no-longer-blocked/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://swiftyfriday.com/you-are-no-longer-blocked/]]></guid>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[How to Download and Install Swift on Mac]]></title>
     <description><![CDATA[https://obelisk.club/blog]]></description>
     <link><![CDATA[https://obelisk.club/blog/install-swift-on-mac]]></link>
     <guid isPermaLink="true"><![CDATA[https://obelisk.club/blog/install-swift-on-mac]]></guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[You are no longer blocked: propose the fix instead of filing the ticket]]></title>
+    <description><![CDATA[https://swiftyfriday.com/]]></description>
+    <link><![CDATA[https://swiftyfriday.com/you-are-no-longer-blocked/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://swiftyfriday.com/you-are-no-longer-blocked/]]></guid>
     <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -469,14 +477,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://christianselig.com]]></description>
     <link><![CDATA[https://christianselig.com/2026/11/3d-print-iphone-duo-accessories/]]></link>
     <guid isPermaLink="true"><![CDATA[https://christianselig.com/2026/11/3d-print-iphone-duo-accessories/]]></guid>
-    <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Shipping Solo]]></title>
-    <description><![CDATA[https://www.stphndxn.com/]]></description>
-    <link><![CDATA[https://dxn.studio/blog/shipping-solo/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://dxn.studio/blog/shipping-solo/]]></guid>
     <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
