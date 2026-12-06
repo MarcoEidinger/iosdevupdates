@@ -6,7 +6,23 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Sun, 06 Dec 2026 03:03:53 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 12:59:44 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[Your CI Runner Is Production]]></title>
+    <description><![CDATA[https://appforce1.net/blog/]]></description>
+    <link><![CDATA[https://appforce1.net/blog/your-ci-runner-is-production]]></link>
+    <guid isPermaLink="true"><![CDATA[https://appforce1.net/blog/your-ci-runner-is-production]]></guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Program for One]]></title>
+    <description><![CDATA[https://ignorethecode.net/blog/]]></description>
+    <link><![CDATA[https://ignorethecode.net/blog/2026/12/06/program_for_one/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://ignorethecode.net/blog/2026/12/06/program_for_one/]]></guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[Lifetime purchase while a subscription is active]]></title>
@@ -153,6 +169,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[Prefer Determinism, Then Measure It]]></title>
+    <description><![CDATA[https://alejandromp.com/development/]]></description>
+    <link><![CDATA[https://alejandromp.com/development/blog/prefer-determinism-then-measure-it]]></link>
+    <guid isPermaLink="true"><![CDATA[https://alejandromp.com/development/blog/prefer-determinism-then-measure-it]]></guid>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[DESIGN.md for mobile apps: a complete example for iOS and Android]]></title>
     <description><![CDATA[https://www.appetiteui.com/blog]]></description>
     <link><![CDATA[https://www.appetiteui.com/blog/design-md-mobile-app]]></link>
@@ -182,14 +206,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://azamsharp.com/2026/12/01/give-your-ai-coding-agents-better-direction-with-scaffolding]]></link>
     <guid isPermaLink="true"><![CDATA[https://azamsharp.com/2026/12/01/give-your-ai-coding-agents-better-direction-with-scaffolding]]></guid>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Best Practices for an AI iOS Engineer]]></title>
-    <description><![CDATA[https://appforce1.net/blog/]]></description>
-    <link><![CDATA[https://appforce1.net/blog/best-practices-for-an-ai-ios-engineer]]></link>
-    <guid isPermaLink="true"><![CDATA[https://appforce1.net/blog/best-practices-for-an-ai-ios-engineer]]></guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
 <item>
@@ -462,22 +478,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://bestlatestapps.com/blog/free-interviewer-scorecard-for-ios-android-and-backend/]]></link>
     <guid isPermaLink="true"><![CDATA[https://bestlatestapps.com/blog/free-interviewer-scorecard-for-ios-android-and-backend/]]></guid>
     <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[I Accidentally Got Claude Code and Codex Talking]]></title>
-    <description><![CDATA[https://samwize.com]]></description>
-    <link><![CDATA[https://samwize.com/2026/11/19/i-accidentally-got-claude-code-and-codex-talking/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://samwize.com/2026/11/19/i-accidentally-got-claude-code-and-codex-talking/]]></guid>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Why You Shouldn't Miss Antigravity app]]></title>
-    <description><![CDATA[https://wezzard.com/]]></description>
-    <link><![CDATA[https://wezzard.com/post/2026/11/making-antigravity-gui-usable-86d9/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://wezzard.com/post/2026/11/making-antigravity-gui-usable-86d9/]]></guid>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
 </channel>
