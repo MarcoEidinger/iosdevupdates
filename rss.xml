@@ -6,7 +6,23 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Sun, 06 Dec 2026 12:59:44 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 21:42:39 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[Share iOS Simulator Flows with Designers and QA Engineers]]></title>
+    <description><![CDATA[https://www.avanderlee.com]]></description>
+    <link><![CDATA[https://www.avanderlee.com/ai-development/share-ios-simulator-flows-with-designers-and-qa-engineers/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.avanderlee.com/ai-development/share-ios-simulator-flows-with-designers-and-qa-engineers/]]></guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Better Bazel Error Messages with the Label Object]]></title>
+    <description><![CDATA[https://adincebic.com]]></description>
+    <link><![CDATA[https://adincebic.com/2026/12/06/better-bazel-error-messages-with.html]]></link>
+    <guid isPermaLink="true"><![CDATA[https://adincebic.com/2026/12/06/better-bazel-error-messages-with.html]]></guid>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[Your CI Runner Is Production]]></title>
@@ -241,14 +257,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[xctrace: Parse Xcode Instruments Traces with AI Agents]]></title>
-    <description><![CDATA[https://www.avanderlee.com]]></description>
-    <link><![CDATA[https://www.avanderlee.com/ai-development/xctrace-parse-xcode-instruments-traces-with-ai-agents/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.avanderlee.com/ai-development/xctrace-parse-xcode-instruments-traces-with-ai-agents/]]></guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Finding Balance as Development Changes]]></title>
     <description><![CDATA[https://www.ioscoffeebreak.com/]]></description>
     <link><![CDATA[https://www.ioscoffeebreak.com/issue/issue82]]></link>
@@ -293,14 +301,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://ko9.org/]]></description>
     <link><![CDATA[https://ko9.org/posts/extracting-values-from-decimal/]]></link>
     <guid isPermaLink="true"><![CDATA[https://ko9.org/posts/extracting-values-from-decimal/]]></guid>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Custom Mnemonics for Bazel File Write Actions]]></title>
-    <description><![CDATA[https://adincebic.com]]></description>
-    <link><![CDATA[https://adincebic.com/2026/11/29/custom-mnemonics-for-bazel-file.html]]></link>
-    <guid isPermaLink="true"><![CDATA[https://adincebic.com/2026/11/29/custom-mnemonics-for-bazel-file.html]]></guid>
     <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
