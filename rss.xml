@@ -6,7 +6,7 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Sun, 06 Dec 2026 21:42:39 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 03:04:13 +0000</lastBuildDate>
 
 <item>
     <title><![CDATA[Share iOS Simulator Flows with Designers and QA Engineers]]></title>
@@ -73,18 +73,18 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Past and future of macOS Privacy & Security System Settings]]></title>
-    <description><![CDATA[http://lapcatsoftware.com/articles/index.html]]></description>
-    <link><![CDATA[https://lapcatsoftware.com/articles/2026/12/2.html]]></link>
-    <guid isPermaLink="true"><![CDATA[https://lapcatsoftware.com/articles/2026/12/2.html]]></guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Chicago Is Not Your Location]]></title>
     <description><![CDATA[https://trevorturk.github.io]]></description>
     <link><![CDATA[https://trevorturk.github.io/chicago-is-not-your-location]]></link>
     <guid isPermaLink="true"><![CDATA[https://trevorturk.github.io/chicago-is-not-your-location]]></guid>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Past and future of macOS Privacy & Security System Settings]]></title>
+    <description><![CDATA[http://lapcatsoftware.com/articles/index.html]]></description>
+    <link><![CDATA[https://lapcatsoftware.com/articles/2026/12/2.html]]></link>
+    <guid isPermaLink="true"><![CDATA[https://lapcatsoftware.com/articles/2026/12/2.html]]></guid>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -297,6 +297,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[How to use the Xcode 27 MCP server and agent tools]]></title>
+    <description><![CDATA[https://onmyway133.com/]]></description>
+    <link><![CDATA[https://onmyway133.com/posts/how-to-use-the-xcode-27-mcp-server-and-agent-tools/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://onmyway133.com/posts/how-to-use-the-xcode-27-mcp-server-and-agent-tools/]]></guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[Extracting Values from Decimal]]></title>
     <description><![CDATA[https://ko9.org/]]></description>
     <link><![CDATA[https://ko9.org/posts/extracting-values-from-decimal/]]></link>
@@ -321,18 +329,18 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[How to Download and Install Swift on Mac]]></title>
-    <description><![CDATA[https://obelisk.club/blog]]></description>
-    <link><![CDATA[https://obelisk.club/blog/install-swift-on-mac]]></link>
-    <guid isPermaLink="true"><![CDATA[https://obelisk.club/blog/install-swift-on-mac]]></guid>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[You are no longer blocked: propose the fix instead of filing the ticket]]></title>
     <description><![CDATA[https://swiftyfriday.com/]]></description>
     <link><![CDATA[https://swiftyfriday.com/you-are-no-longer-blocked/]]></link>
     <guid isPermaLink="true"><![CDATA[https://swiftyfriday.com/you-are-no-longer-blocked/]]></guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[How to Download and Install Swift on Mac]]></title>
+    <description><![CDATA[https://obelisk.club/blog]]></description>
+    <link><![CDATA[https://obelisk.club/blog/install-swift-on-mac]]></link>
+    <guid isPermaLink="true"><![CDATA[https://obelisk.club/blog/install-swift-on-mac]]></guid>
     <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -469,14 +477,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://joshholtz.com/blog/]]></description>
     <link><![CDATA[https://www.joshholtz.com/blog/2026/11/20/building-a-deterministic-environment]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.joshholtz.com/blog/2026/11/20/building-a-deterministic-environment]]></guid>
-    <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Free Interviewer Scorecard for iOS, Android and Backend]]></title>
-    <description><![CDATA[https://bestlatestapps.com/blog/]]></description>
-    <link><![CDATA[https://bestlatestapps.com/blog/free-interviewer-scorecard-for-ios-android-and-backend/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://bestlatestapps.com/blog/free-interviewer-scorecard-for-ios-android-and-backend/]]></guid>
     <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
