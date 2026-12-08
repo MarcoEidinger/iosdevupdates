@@ -6,7 +6,23 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Mon, 07 Dec 2026 14:56:24 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 04:54:56 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[The state machine and log-scale gauge behind Spotify's Page Match]]></title>
+    <description><![CDATA[https://sairamkotha.hashnode.dev]]></description>
+    <link><![CDATA[https://sairamkotha.hashnode.dev/spotify-page-match-state-machine-log-gauge]]></link>
+    <guid isPermaLink="true"><![CDATA[https://sairamkotha.hashnode.dev/spotify-page-match-state-machine-log-gauge]]></guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[iPhone Managed Financing]]></title>
+    <description><![CDATA[https://mjtsai.com/blog/]]></description>
+    <link><![CDATA[https://mjtsai.com/blog/2026/12/07/iphone-managed-financing/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/07/iphone-managed-financing/]]></guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[It Turns Out SwiftUI Was Once Considered for Open Source - Fatbobman's Swift Weekly #165]]></title>
@@ -45,6 +61,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://apps.advoss.de/en/blog.html]]></description>
     <link><![CDATA[https://apps.advoss.de/en/blog/2026/whats-new-in-timers-alarms-1-6.html]]></link>
     <guid isPermaLink="true"><![CDATA[https://apps.advoss.de/en/blog/2026/whats-new-in-timers-alarms-1-6.html]]></guid>
+    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[SVG vs Lottie vs Rive in Flutter: which animation format to pick]]></title>
+    <description><![CDATA[https://treamz.me/blog/]]></description>
+    <link><![CDATA[https://treamz.me/blog/svg-vs-lottie-vs-rive]]></link>
+    <guid isPermaLink="true"><![CDATA[https://treamz.me/blog/svg-vs-lottie-vs-rive]]></guid>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -118,14 +142,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://www.sagarunagar.com/blog/swiftui-appearsactive-inactive-windows/]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.sagarunagar.com/blog/swiftui-appearsactive-inactive-windows/]]></guid>
     <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Weathergraph 1.0.378]]></title>
-    <description><![CDATA[https://mjtsai.com/blog/]]></description>
-    <link><![CDATA[https://mjtsai.com/blog/2026/12/04/weathergraph-1-0-378/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/04/weathergraph-1-0-378/]]></guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 <item>
@@ -353,14 +369,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[7 On-Device AI Patterns Worth Copying, From Reading TikTok's Android App]]></title>
-    <description><![CDATA[https://sairamkotha.hashnode.dev]]></description>
-    <link><![CDATA[https://sairamkotha.hashnode.dev/7-on-device-ai-patterns-worth-copying-from-reading-tiktok-s-android-app]]></link>
-    <guid isPermaLink="true"><![CDATA[https://sairamkotha.hashnode.dev/7-on-device-ai-patterns-worth-copying-from-reading-tiktok-s-android-app]]></guid>
-    <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Everything that's new in Running Track 2026.3.0]]></title>
     <description><![CDATA[https://www.neilmacy.co.uk/]]></description>
     <link><![CDATA[https://www.neilmacy.co.uk/blog/running-track-2026.3.0/]]></link>
@@ -469,14 +477,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://nshipster.com]]></description>
     <link><![CDATA[https://nshipster.com/cron-and-calendar-recurrencerule]]></link>
     <guid isPermaLink="true"><![CDATA[https://nshipster.com/cron-and-calendar-recurrencerule]]></guid>
-    <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Frames is deprecated]]></title>
-    <description><![CDATA[https://blog.studiolanes.com/spatial]]></description>
-    <link><![CDATA[https://blog.studiolanes.com/frames]]></link>
-    <guid isPermaLink="true"><![CDATA[https://blog.studiolanes.com/frames]]></guid>
     <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
