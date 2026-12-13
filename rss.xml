@@ -6,7 +6,31 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Sat, 12 Dec 2026 09:16:13 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 01:53:10 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[Running Ephemeral Containers in CI and Local Workflows]]></title>
+    <description><![CDATA[https://appforce1.net/blog/]]></description>
+    <link><![CDATA[https://appforce1.net/blog/running-ephemeral-containers-in-ci-and-local-workflows]]></link>
+    <guid isPermaLink="true"><![CDATA[https://appforce1.net/blog/running-ephemeral-containers-in-ci-and-local-workflows]]></guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Why I removed Apple's Foundation Models from my app]]></title>
+    <description><![CDATA[https://roland.leth.ro/]]></description>
+    <link><![CDATA[https://roland.leth.ro/blog/tech/why-i-removed-apples-foundation-models-from-my-app]]></link>
+    <guid isPermaLink="true"><![CDATA[https://roland.leth.ro/blog/tech/why-i-removed-apples-foundation-models-from-my-app]]></guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Cockpit 1.1.0: the daily dashboard, now for Mac]]></title>
+    <description><![CDATA[https://yorben.me]]></description>
+    <link><![CDATA[https://yorben.me/cockpit/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://yorben.me/cockpit/]]></guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[A latent WordPress bug triggered by a Safari fix]]></title>
@@ -21,6 +45,22 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://mikezornek.com/]]></description>
     <link><![CDATA[https://mikezornek.com/posts/2026/12/ai-workflow-notes/]]></link>
     <guid isPermaLink="true"><![CDATA[https://mikezornek.com/posts/2026/12/ai-workflow-notes/]]></guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[iPhone Duo: First Impressions and How to Adapt Your App]]></title>
+    <description><![CDATA[https://www.thomashanning.com]]></description>
+    <link><![CDATA[https://www.thomashanning.com/iphone-duo-apps/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.thomashanning.com/iphone-duo-apps/]]></guid>
+    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[ What if Pi were all you needed to build Apple apps? ]]></title>
+    <description><![CDATA[https://tuist.dev/]]></description>
+    <link><![CDATA[https://tuist.dev/blog/2026/12/12/pi-sandbox]]></link>
+    <guid isPermaLink="true"><![CDATA[https://tuist.dev/blog/2026/12/12/pi-sandbox]]></guid>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -73,14 +113,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Gids: Bloktips tegen afleiding, minder scrollen tijdens de blok]]></title>
-    <description><![CDATA[https://yorben.me]]></description>
-    <link><![CDATA[https://yorben.me/guides/bloktips/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://yorben.me/guides/bloktips/]]></guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Three ways 48 kHz broke my click track]]></title>
     <description><![CDATA[https://en.kou-works.jp]]></description>
     <link><![CDATA[https://en.kou-works.jp/blog/three-48khz-traps/]]></link>
@@ -97,26 +129,10 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[ Tuist in 2026: Beyond Xcode, down to bare metal ]]></title>
-    <description><![CDATA[https://tuist.dev/]]></description>
-    <link><![CDATA[https://tuist.dev/blog/2026/12/11/2026-in-review]]></link>
-    <guid isPermaLink="true"><![CDATA[https://tuist.dev/blog/2026/12/11/2026-in-review]]></guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[How I’d evaluate an automated reviewer]]></title>
     <description><![CDATA[https://hboon.com/]]></description>
     <link><![CDATA[https://hboon.com/how-i-d-evaluate-an-automated-reviewer]]></link>
     <guid isPermaLink="true"><![CDATA[https://hboon.com/how-i-d-evaluate-an-automated-reviewer]]></guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Do iOS 2027: Dates are set]]></title>
-    <description><![CDATA[https://appforce1.net/blog/]]></description>
-    <link><![CDATA[https://appforce1.net/blog/do-ios-2027]]></link>
-    <guid isPermaLink="true"><![CDATA[https://appforce1.net/blog/do-ios-2027]]></guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -129,14 +145,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Trying Out Discord]]></title>
-    <description><![CDATA[https://elegantchaos.com/news/]]></description>
-    <link><![CDATA[https://elegantchaos.com/2026/12/10/trying-discord.html]]></link>
-    <guid isPermaLink="true"><![CDATA[https://elegantchaos.com/2026/12/10/trying-discord.html]]></guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[What’s new in Sudoku 1.3: Killer Sudoku]]></title>
     <description><![CDATA[https://apps.advoss.de/en/blog.html]]></description>
     <link><![CDATA[https://apps.advoss.de/en/blog/2026/whats-new-in-sudoku-1-3.html]]></link>
@@ -145,10 +153,10 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Xcode for Windows: Can You Build iOS Apps on a PC?]]></title>
-    <description><![CDATA[https://www.thomashanning.com]]></description>
-    <link><![CDATA[https://www.thomashanning.com/xcode-for-windows/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.thomashanning.com/xcode-for-windows/]]></guid>
+    <title><![CDATA[Trying Out Discord]]></title>
+    <description><![CDATA[https://elegantchaos.com/news/]]></description>
+    <link><![CDATA[https://elegantchaos.com/2026/12/10/trying-discord.html]]></link>
+    <guid isPermaLink="true"><![CDATA[https://elegantchaos.com/2026/12/10/trying-discord.html]]></guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -221,14 +229,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://mcmizzle.com/blog/]]></description>
     <link><![CDATA[https://mcmizzle.com/blog/ios-app-on-mac-holds-display-awake/]]></link>
     <guid isPermaLink="true"><![CDATA[https://mcmizzle.com/blog/ios-app-on-mac-holds-display-awake/]]></guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Detecting a new day in a SwiftUI app]]></title>
-    <description><![CDATA[https://roland.leth.ro/]]></description>
-    <link><![CDATA[https://roland.leth.ro/blog/tech/detecting-a-new-day-in-a-swiftui-app]]></link>
-    <guid isPermaLink="true"><![CDATA[https://roland.leth.ro/blog/tech/detecting-a-new-day-in-a-swiftui-app]]></guid>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -470,14 +470,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://obelisk.club/blog/install-swift-on-mac]]></link>
     <guid isPermaLink="true"><![CDATA[https://obelisk.club/blog/install-swift-on-mac]]></guid>
     <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Everything that's new in Running Track 2026.3.0]]></title>
-    <description><![CDATA[https://www.neilmacy.co.uk/]]></description>
-    <link><![CDATA[https://www.neilmacy.co.uk/blog/running-track-2026.3.0/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.neilmacy.co.uk/blog/running-track-2026.3.0/]]></guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
 </channel>
