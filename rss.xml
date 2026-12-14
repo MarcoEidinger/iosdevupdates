@@ -6,7 +6,15 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Sun, 13 Dec 2026 15:42:19 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 06:11:23 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[Trimming unused Starlark flags in Bazel]]></title>
+    <description><![CDATA[https://adincebic.com]]></description>
+    <link><![CDATA[https://adincebic.com/2026/12/13/trimming-unused-starlark-flags-in.html]]></link>
+    <guid isPermaLink="true"><![CDATA[https://adincebic.com/2026/12/13/trimming-unused-starlark-flags-in.html]]></guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[The worst app ever made, in the worst App Store ever made]]></title>
@@ -21,6 +29,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://yorben.me]]></description>
     <link><![CDATA[https://yorben.me/rime/]]></link>
     <guid isPermaLink="true"><![CDATA[https://yorben.me/rime/]]></guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Screen time blocker apps for iPhone: 8 compared]]></title>
+    <description><![CDATA[https://treamz.me/blog/]]></description>
+    <link><![CDATA[https://treamz.me/blog/screen-time-blocker-apps-compared]]></link>
+    <guid isPermaLink="true"><![CDATA[https://treamz.me/blog/screen-time-blocker-apps-compared]]></guid>
     <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -273,26 +289,10 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[SVG vs Lottie vs Rive in Flutter: which animation format to pick]]></title>
-    <description><![CDATA[https://treamz.me/blog/]]></description>
-    <link><![CDATA[https://treamz.me/blog/svg-vs-lottie-vs-rive]]></link>
-    <guid isPermaLink="true"><![CDATA[https://treamz.me/blog/svg-vs-lottie-vs-rive]]></guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Share iOS Simulator Flows with Designers and QA Engineers]]></title>
     <description><![CDATA[https://www.avanderlee.com]]></description>
     <link><![CDATA[https://www.avanderlee.com/ai-development/share-ios-simulator-flows-with-designers-and-qa-engineers/]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.avanderlee.com/ai-development/share-ios-simulator-flows-with-designers-and-qa-engineers/]]></guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Better Bazel Error Messages with the Label Object]]></title>
-    <description><![CDATA[https://adincebic.com]]></description>
-    <link><![CDATA[https://adincebic.com/2026/12/06/better-bazel-error-messages-with.html]]></link>
-    <guid isPermaLink="true"><![CDATA[https://adincebic.com/2026/12/06/better-bazel-error-messages-with.html]]></guid>
     <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -457,18 +457,18 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Building Cryo with agents]]></title>
-    <description><![CDATA[https://rizwan.dev]]></description>
-    <link><![CDATA[https://rizwan.dev/blog/2026-11-29_building-cryo-with-agents/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://rizwan.dev/blog/2026-11-29_building-cryo-with-agents/]]></guid>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[How to Download and Install Swift on Mac]]></title>
     <description><![CDATA[https://obelisk.club/blog]]></description>
     <link><![CDATA[https://obelisk.club/blog/install-swift-on-mac]]></link>
     <guid isPermaLink="true"><![CDATA[https://obelisk.club/blog/install-swift-on-mac]]></guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Building Cryo with agents]]></title>
+    <description><![CDATA[https://rizwan.dev]]></description>
+    <link><![CDATA[https://rizwan.dev/blog/2026-11-29_building-cryo-with-agents/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://rizwan.dev/blog/2026-11-29_building-cryo-with-agents/]]></guid>
     <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
