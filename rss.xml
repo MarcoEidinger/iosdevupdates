@@ -6,7 +6,95 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Tue, 15 Dec 2026 04:38:31 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 02:00:59 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[ Run iOS end-to-end tests on remote simulators with e2e and Tuist ]]></title>
+    <description><![CDATA[https://tuist.dev/]]></description>
+    <link><![CDATA[https://tuist.dev/blog/2026/12/16/e2e-ios-simulators]]></link>
+    <guid isPermaLink="true"><![CDATA[https://tuist.dev/blog/2026/12/16/e2e-ios-simulators]]></guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[macOS 27.3]]></title>
+    <description><![CDATA[https://mjtsai.com/blog/]]></description>
+    <link><![CDATA[https://mjtsai.com/blog/2026/12/15/macos-27-3/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/15/macos-27-3/]]></guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Security in Vapor in the age of AI]]></title>
+    <description><![CDATA[https://blog.vapor.codes]]></description>
+    <link><![CDATA[https://blog.vapor.codes/posts/security-in-vapor-in-age-of-ai/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://blog.vapor.codes/posts/security-in-vapor-in-age-of-ai/]]></guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Cockpit 1.1.1, Frostline 0.1.2 and Rime 1.1.2: a coffee button]]></title>
+    <description><![CDATA[https://yorben.me]]></description>
+    <link><![CDATA[https://yorben.me/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://yorben.me/]]></guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Safari 27.3 annoyances]]></title>
+    <description><![CDATA[http://lapcatsoftware.com/articles/index.html]]></description>
+    <link><![CDATA[https://lapcatsoftware.com/articles/2026/12/6.html]]></link>
+    <guid isPermaLink="true"><![CDATA[https://lapcatsoftware.com/articles/2026/12/6.html]]></guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Building SessionReady with Axminster]]></title>
+    <description><![CDATA[https://www.sicpers.info/]]></description>
+    <link><![CDATA[https://www.sicpers.info/2026/12/building-sessionready-with-axminster/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.sicpers.info/2026/12/building-sessionready-with-axminster/]]></guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[A focused tvOS button painted over my whole screen, and focusEffectDisabled didn't stop it]]></title>
+    <description><![CDATA[https://mcmizzle.com/blog/]]></description>
+    <link><![CDATA[https://mcmizzle.com/blog/tvos-button-focus-effect-wont-disable/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mcmizzle.com/blog/tvos-button-focus-effect-wont-disable/]]></guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Default MainActor isolation crashes in Swift 6]]></title>
+    <description><![CDATA[https://roland.leth.ro/]]></description>
+    <link><![CDATA[https://roland.leth.ro/blog/tech/default-mainactor-isolation-crashes-in-swift-6]]></link>
+    <guid isPermaLink="true"><![CDATA[https://roland.leth.ro/blog/tech/default-mainactor-isolation-crashes-in-swift-6]]></guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Keeping track of Claude Code sessions with BX 2.0]]></title>
+    <description><![CDATA[https://holtwick.de/blog/]]></description>
+    <link><![CDATA[https://holtwick.de/blog/bx-agent-sessions]]></link>
+    <guid isPermaLink="true"><![CDATA[https://holtwick.de/blog/bx-agent-sessions]]></guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[iOS 27.3 Release Notes for Developers: What Changed]]></title>
+    <description><![CDATA[https://blakecrosley.com/writing/series/apple-ecosystem]]></description>
+    <link><![CDATA[https://blakecrosley.com/blog/ios-27-3-release-notes]]></link>
+    <guid isPermaLink="true"><![CDATA[https://blakecrosley.com/blog/ios-27-3-release-notes]]></guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Photos and slideshows on your TV with AirPlay]]></title>
+    <description><![CDATA[https://apps.advoss.de/en/blog.html]]></description>
+    <link><![CDATA[https://apps.advoss.de/en/blog/2026/photos-on-your-tv-with-airplay.html]]></link>
+    <guid isPermaLink="true"><![CDATA[https://apps.advoss.de/en/blog/2026/photos-on-your-tv-with-airplay.html]]></guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[Search per keystroke: 89 ms to 9 ms]]></title>
@@ -17,26 +105,26 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[Keep a Product Journal Alongside Your Code]]></title>
+    <description><![CDATA[https://www.theswift.dev]]></description>
+    <link><![CDATA[https://www.theswift.dev/posts/keep-a-product-journal-alongside-your-code/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/keep-a-product-journal-alongside-your-code/]]></guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Vibe Coding vs. Agentic Coding]]></title>
+    <description><![CDATA[https://www.thomashanning.com]]></description>
+    <link><![CDATA[https://www.thomashanning.com/vibe-coding-vs-agentic-coding/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.thomashanning.com/vibe-coding-vs-agentic-coding/]]></guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[How to use Swift macro for MCP tool definition]]></title>
     <description><![CDATA[https://onmyway133.com/]]></description>
     <link><![CDATA[https://onmyway133.com/posts/how-to-use-swift-macro-for-mcp-tool-definition/]]></link>
     <guid isPermaLink="true"><![CDATA[https://onmyway133.com/posts/how-to-use-swift-macro-for-mcp-tool-definition/]]></guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Christopher Curry, RIP]]></title>
-    <description><![CDATA[https://mjtsai.com/blog/]]></description>
-    <link><![CDATA[https://mjtsai.com/blog/2026/12/14/chris-curry-rip/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/14/chris-curry-rip/]]></guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Rime 1.1.1: quicker answers about your PDF]]></title>
-    <description><![CDATA[https://yorben.me]]></description>
-    <link><![CDATA[https://yorben.me/rime/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://yorben.me/rime/]]></guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -97,26 +185,10 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Would You Let This AI Reviewer Comment on Your Pull Requests?]]></title>
-    <description><![CDATA[https://www.theswift.dev]]></description>
-    <link><![CDATA[https://www.theswift.dev/posts/evaluate-an-ai-reviewer-on-swift-pull-requests/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/evaluate-an-ai-reviewer-on-swift-pull-requests/]]></guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Trimming unused Starlark flags in Bazel]]></title>
     <description><![CDATA[https://adincebic.com]]></description>
     <link><![CDATA[https://adincebic.com/2026/12/13/trimming-unused-starlark-flags-in.html]]></link>
     <guid isPermaLink="true"><![CDATA[https://adincebic.com/2026/12/13/trimming-unused-starlark-flags-in.html]]></guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[The worst app ever made, in the worst App Store ever made]]></title>
-    <description><![CDATA[http://lapcatsoftware.com/articles/index.html]]></description>
-    <link><![CDATA[https://lapcatsoftware.com/articles/2026/12/5.html]]></link>
-    <guid isPermaLink="true"><![CDATA[https://lapcatsoftware.com/articles/2026/12/5.html]]></guid>
     <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -129,34 +201,10 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Why I removed Apple's Foundation Models from my app]]></title>
-    <description><![CDATA[https://roland.leth.ro/]]></description>
-    <link><![CDATA[https://roland.leth.ro/blog/tech/why-i-removed-apples-foundation-models-from-my-app]]></link>
-    <guid isPermaLink="true"><![CDATA[https://roland.leth.ro/blog/tech/why-i-removed-apples-foundation-models-from-my-app]]></guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[AI Workflow Notes, December 2026]]></title>
     <description><![CDATA[https://mikezornek.com/]]></description>
     <link><![CDATA[https://mikezornek.com/posts/2026/12/ai-workflow-notes/]]></link>
     <guid isPermaLink="true"><![CDATA[https://mikezornek.com/posts/2026/12/ai-workflow-notes/]]></guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[iPhone Duo: First Impressions and How to Adapt Your App]]></title>
-    <description><![CDATA[https://www.thomashanning.com]]></description>
-    <link><![CDATA[https://www.thomashanning.com/iphone-duo-apps/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.thomashanning.com/iphone-duo-apps/]]></guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[ What if Pi were all you needed to build Apple apps? ]]></title>
-    <description><![CDATA[https://tuist.dev/]]></description>
-    <link><![CDATA[https://tuist.dev/blog/2026/12/12/pi-sandbox]]></link>
-    <guid isPermaLink="true"><![CDATA[https://tuist.dev/blog/2026/12/12/pi-sandbox]]></guid>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -173,14 +221,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://ivanthinking.net/tags/ios-development/]]></description>
     <link><![CDATA[https://ivanthinking.net/2026/12/11/ready-time-3.15-and-3.16-apple-watch-alarms-japanese/]]></link>
     <guid isPermaLink="true"><![CDATA[https://ivanthinking.net/2026/12/11/ready-time-3.15-and-3.16-apple-watch-alarms-japanese/]]></guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[It’s not taste that you provide]]></title>
-    <description><![CDATA[https://www.sicpers.info/]]></description>
-    <link><![CDATA[https://www.sicpers.info/2026/12/its-not-taste-that-you-provide/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.sicpers.info/2026/12/its-not-taste-that-you-provide/]]></guid>
     <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -213,14 +253,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://racecondition.software/]]></description>
     <link><![CDATA[https://racecondition.software/blog/unhobbling]]></link>
     <guid isPermaLink="true"><![CDATA[https://racecondition.software/blog/unhobbling]]></guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[What’s new in Sudoku 1.3: Killer Sudoku]]></title>
-    <description><![CDATA[https://apps.advoss.de/en/blog.html]]></description>
-    <link><![CDATA[https://apps.advoss.de/en/blog/2026/whats-new-in-sudoku-1-3.html]]></link>
-    <guid isPermaLink="true"><![CDATA[https://apps.advoss.de/en/blog/2026/whats-new-in-sudoku-1-3.html]]></guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -265,14 +297,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Same product, five or fifty engineers. What changes?]]></title>
-    <description><![CDATA[https://novinfard.medium.com]]></description>
-    <link><![CDATA[https://levelup.gitconnected.com/same-product-five-or-fifty-engineers-what-changes-3fd5fbd815df?source=rss-6bca32d7b400------2]]></link>
-    <guid isPermaLink="true"><![CDATA[https://levelup.gitconnected.com/same-product-five-or-fifty-engineers-what-changes-3fd5fbd815df?source=rss-6bca32d7b400------2]]></guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Hey Siri, Who Said Yes?]]></title>
     <description><![CDATA[https://rambo.codes]]></description>
     <link><![CDATA[https://rambo.codes/posts/2026-12-08-hey-siri-who-said-yes]]></link>
@@ -285,14 +309,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://swiftrocks.com/]]></description>
     <link><![CDATA[https://swiftrocks.com/using-ssh-certificates-and-a-flipper-zero-for-homelab-access]]></link>
     <guid isPermaLink="true"><![CDATA[https://swiftrocks.com/using-ssh-certificates-and-a-flipper-zero-for-homelab-access]]></guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[My iOS app held a Mac's display awake, and I never asked it to]]></title>
-    <description><![CDATA[https://mcmizzle.com/blog/]]></description>
-    <link><![CDATA[https://mcmizzle.com/blog/ios-app-on-mac-holds-display-awake/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mcmizzle.com/blog/ios-app-on-mac-holds-display-awake/]]></guid>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -357,14 +373,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://trevorturk.github.io]]></description>
     <link><![CDATA[https://trevorturk.github.io/chicago-is-not-your-location]]></link>
     <guid isPermaLink="true"><![CDATA[https://trevorturk.github.io/chicago-is-not-your-location]]></guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[James Bond watch party]]></title>
-    <description><![CDATA[https://holtwick.de/blog/]]></description>
-    <link><![CDATA[https://holtwick.de/blog/james-bond-watchparty]]></link>
-    <guid isPermaLink="true"><![CDATA[https://holtwick.de/blog/james-bond-watchparty]]></guid>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -461,14 +469,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://ko9.org/]]></description>
     <link><![CDATA[https://ko9.org/posts/extracting-values-from-decimal/]]></link>
     <guid isPermaLink="true"><![CDATA[https://ko9.org/posts/extracting-values-from-decimal/]]></guid>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[A Job or a Hobby]]></title>
-    <description><![CDATA[https://padraig.org/]]></description>
-    <link><![CDATA[https://padraig.org/gamedev/2026/11/29/job-or-hobby]]></link>
-    <guid isPermaLink="true"><![CDATA[https://padraig.org/gamedev/2026/11/29/job-or-hobby]]></guid>
     <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
