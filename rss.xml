@@ -6,7 +6,47 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Wed, 16 Dec 2026 02:00:59 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 13:39:06 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[Veil 0.1.1, Tape 1.0.1, Needle 1.0.1 and Hup 0.1.1: a coffee button]]></title>
+    <description><![CDATA[https://yorben.me]]></description>
+    <link><![CDATA[https://yorben.me/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://yorben.me/]]></guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Your iOS App Is Slow Before It Runs a Single Line of Your Code]]></title>
+    <description><![CDATA[https://soumyamahunt.medium.com/]]></description>
+    <link><![CDATA[https://soumyamahunt.medium.com/your-ios-app-is-slow-before-it-runs-a-single-line-of-your-code-e3e224be6798?source=rss-41d824adb39d------2]]></link>
+    <guid isPermaLink="true"><![CDATA[https://soumyamahunt.medium.com/your-ios-app-is-slow-before-it-runs-a-single-line-of-your-code-e3e224be6798?source=rss-41d824adb39d------2]]></guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[How to check if a Mac app is notarized (Gatekeeper guide)]]></title>
+    <description><![CDATA[https://macappindex.com/blog]]></description>
+    <link><![CDATA[https://macappindex.com/blog/how-to-check-if-mac-app-is-notarized-gatekeeper?utm_source=macappindex.com&utm_medium=rss]]></link>
+    <guid isPermaLink="true"><![CDATA[https://macappindex.com/blog/how-to-check-if-mac-app-is-notarized-gatekeeper?utm_source=macappindex.com&utm_medium=rss]]></guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[GitHub Pull Request Artifacts Make Agent PRs Readable Again]]></title>
+    <description><![CDATA[https://samwize.com]]></description>
+    <link><![CDATA[https://samwize.com/2026/12/16/github-pull-request-artifacts-make-agent-prs-readable/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://samwize.com/2026/12/16/github-pull-request-artifacts-make-agent-prs-readable/]]></guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[What Actually Belongs in AGENTS.md for a Swift App?]]></title>
+    <description><![CDATA[https://www.theswift.dev]]></description>
+    <link><![CDATA[https://www.theswift.dev/posts/test-agent-instructions-in-a-swift-project/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/test-agent-instructions-in-a-swift-project/]]></guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[ Run iOS end-to-end tests on remote simulators with e2e and Tuist ]]></title>
@@ -29,14 +69,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://blog.vapor.codes]]></description>
     <link><![CDATA[https://blog.vapor.codes/posts/security-in-vapor-in-age-of-ai/]]></link>
     <guid isPermaLink="true"><![CDATA[https://blog.vapor.codes/posts/security-in-vapor-in-age-of-ai/]]></guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Cockpit 1.1.1, Frostline 0.1.2 and Rime 1.1.2: a coffee button]]></title>
-    <description><![CDATA[https://yorben.me]]></description>
-    <link><![CDATA[https://yorben.me/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://yorben.me/]]></guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -105,14 +137,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Keep a Product Journal Alongside Your Code]]></title>
-    <description><![CDATA[https://www.theswift.dev]]></description>
-    <link><![CDATA[https://www.theswift.dev/posts/keep-a-product-journal-alongside-your-code/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/keep-a-product-journal-alongside-your-code/]]></guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Vibe Coding vs. Agentic Coding]]></title>
     <description><![CDATA[https://www.thomashanning.com]]></description>
     <link><![CDATA[https://www.thomashanning.com/vibe-coding-vs-agentic-coding/]]></link>
@@ -133,22 +157,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://www.swiftdevjournal.com/]]></description>
     <link><![CDATA[https://swiftdevjournal.com/posts/split-view-different-detail-views/]]></link>
     <guid isPermaLink="true"><![CDATA[https://swiftdevjournal.com/posts/split-view-different-detail-views/]]></guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[T3 Code and OpenCode Sit at Different Layers]]></title>
-    <description><![CDATA[https://samwize.com]]></description>
-    <link><![CDATA[https://samwize.com/2026/12/15/t3-code-and-opencode-sit-at-different-layers/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://samwize.com/2026/12/15/t3-code-and-opencode-sit-at-different-layers/]]></guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[After the Moat Collapses: The Reverse-Engineering Frenzy and Its Commercial Perils - Fatbobman's Swift Weekly #166]]></title>
-    <description><![CDATA[https://fatbobman.com/en/]]></description>
-    <link><![CDATA[https://fatbobman.com/en/weekly/issue-166/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://fatbobman.com/en/weekly/issue-166/]]></guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -189,6 +197,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://adincebic.com]]></description>
     <link><![CDATA[https://adincebic.com/2026/12/13/trimming-unused-starlark-flags-in.html]]></link>
     <guid isPermaLink="true"><![CDATA[https://adincebic.com/2026/12/13/trimming-unused-starlark-flags-in.html]]></guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[The Pizza Was Not Two Pizzas]]></title>
+    <description><![CDATA[https://appsdonewright.com/posts/]]></description>
+    <link><![CDATA[https://appsdonewright.com/posts/the_pizza_was_not_two_pizzas/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://appsdonewright.com/posts/the_pizza_was_not_two_pizzas/]]></guid>
     <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -297,6 +313,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[Same product, five or fifty engineers. What changes?]]></title>
+    <description><![CDATA[https://novinfard.medium.com]]></description>
+    <link><![CDATA[https://levelup.gitconnected.com/same-product-five-or-fifty-engineers-what-changes-3fd5fbd815df?source=rss-6bca32d7b400------2]]></link>
+    <guid isPermaLink="true"><![CDATA[https://levelup.gitconnected.com/same-product-five-or-fifty-engineers-what-changes-3fd5fbd815df?source=rss-6bca32d7b400------2]]></guid>
+    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[Hey Siri, Who Said Yes?]]></title>
     <description><![CDATA[https://rambo.codes]]></description>
     <link><![CDATA[https://rambo.codes/posts/2026-12-08-hey-siri-who-said-yes]]></link>
@@ -393,6 +417,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[“Unable to type-check in reasonable time” in SwiftUI: what the compiler actually counts and how to…]]></title>
+    <description><![CDATA[https://quasaryy.medium.com]]></description>
+    <link><![CDATA[https://quasaryy.medium.com/unable-to-type-check-in-reasonable-time-in-swiftui-what-the-compiler-actually-counts-and-how-to-57bd484163d8?source=rss-2d4b2b0b78c7------2]]></link>
+    <guid isPermaLink="true"><![CDATA[https://quasaryy.medium.com/unable-to-type-check-in-reasonable-time-in-swiftui-what-the-compiler-actually-counts-and-how-to-57bd484163d8?source=rss-2d4b2b0b78c7------2]]></guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[Google Play closed testing: 12 testers for 14 days]]></title>
     <description><![CDATA[https://shahidhussain.dev/blog/]]></description>
     <link><![CDATA[https://shahidhussain.dev/blog/google-play-closed-testing/]]></link>
@@ -413,14 +445,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://www.appetiteui.com/blog]]></description>
     <link><![CDATA[https://www.appetiteui.com/blog/design-md-mobile-app]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.appetiteui.com/blog/design-md-mobile-app]]></guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[You Don’t Need ReplayKit to Mirror an iOS App]]></title>
-    <description><![CDATA[https://soumyamahunt.medium.com/]]></description>
-    <link><![CDATA[https://soumyamahunt.medium.com/you-dont-need-replaykit-to-mirror-an-ios-app-782886cccedc?source=rss-41d824adb39d------2]]></link>
-    <guid isPermaLink="true"><![CDATA[https://soumyamahunt.medium.com/you-dont-need-replaykit-to-mirror-an-ios-app-782886cccedc?source=rss-41d824adb39d------2]]></guid>
     <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -446,30 +470,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://build.ms/2026/11/30/the-loss-and-rebirth-of-identity/]]></link>
     <guid isPermaLink="true"><![CDATA[https://build.ms/2026/11/30/the-loss-and-rebirth-of-identity/]]></guid>
     <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Finding Balance as Development Changes]]></title>
-    <description><![CDATA[https://www.ioscoffeebreak.com/]]></description>
-    <link><![CDATA[https://www.ioscoffeebreak.com/issue/issue82]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.ioscoffeebreak.com/issue/issue82]]></guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Growing a pixel tree in SwiftUI]]></title>
-    <description><![CDATA[https://nerdyak.tech/]]></description>
-    <link><![CDATA[https://nerdyak.tech/development/2026/11/30/growing-a-pixel-tree-in-swiftui]]></link>
-    <guid isPermaLink="true"><![CDATA[https://nerdyak.tech/development/2026/11/30/growing-a-pixel-tree-in-swiftui]]></guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Extracting Values from Decimal]]></title>
-    <description><![CDATA[https://ko9.org/]]></description>
-    <link><![CDATA[https://ko9.org/posts/extracting-values-from-decimal/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://ko9.org/posts/extracting-values-from-decimal/]]></guid>
-    <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
 </channel>
