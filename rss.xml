@@ -6,7 +6,23 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Wed, 16 Dec 2026 13:39:06 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 22:07:13 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[SpamSieve 3.3.3]]></title>
+    <description><![CDATA[https://mjtsai.com/blog/]]></description>
+    <link><![CDATA[https://mjtsai.com/blog/2026/12/16/spamsieve-3-3-3/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/16/spamsieve-3-3-3/]]></guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[TONE3000]]></title>
+    <description><![CDATA[http://shapeof.com/]]></description>
+    <link><![CDATA[https://shapeof.com/archives/2026/12/tone3000.html]]></link>
+    <guid isPermaLink="true"><![CDATA[https://shapeof.com/archives/2026/12/tone3000.html]]></guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[Veil 0.1.1, Tape 1.0.1, Needle 1.0.1 and Hup 0.1.1: a coffee button]]></title>
@@ -21,6 +37,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://soumyamahunt.medium.com/]]></description>
     <link><![CDATA[https://soumyamahunt.medium.com/your-ios-app-is-slow-before-it-runs-a-single-line-of-your-code-e3e224be6798?source=rss-41d824adb39d------2]]></link>
     <guid isPermaLink="true"><![CDATA[https://soumyamahunt.medium.com/your-ios-app-is-slow-before-it-runs-a-single-line-of-your-code-e3e224be6798?source=rss-41d824adb39d------2]]></guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Your Movies Are on a Hard Drive. You Are on the Sofa. Try ShowShark.]]></title>
+    <description><![CDATA[https://acgao.com/tag/blog/]]></description>
+    <link><![CDATA[https://acgao.com/your-movies-are-on-a-hard-drive-you-are-on-the-sofa-try-showshark/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://acgao.com/your-movies-are-on-a-hard-drive-you-are-on-the-sofa-try-showshark/]]></guid>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -54,14 +78,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://tuist.dev/blog/2026/12/16/e2e-ios-simulators]]></link>
     <guid isPermaLink="true"><![CDATA[https://tuist.dev/blog/2026/12/16/e2e-ios-simulators]]></guid>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[macOS 27.3]]></title>
-    <description><![CDATA[https://mjtsai.com/blog/]]></description>
-    <link><![CDATA[https://mjtsai.com/blog/2026/12/15/macos-27-3/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/15/macos-27-3/]]></guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 <item>
@@ -289,14 +305,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[AI Can Write the Code. Who Is Keeping Your Projects Moving? ExCode for Mac.]]></title>
-    <description><![CDATA[https://acgao.com/tag/blog/]]></description>
-    <link><![CDATA[https://acgao.com/ai-can-write-the-code-who-is-keeping-your-projects-moving-excode-for-mac/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://acgao.com/ai-can-write-the-code-who-is-keeping-your-projects-moving-excode-for-mac/]]></guid>
-    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[He had Tech Lead on his CV. The iOS interview told a different story]]></title>
     <description><![CDATA[https://salari.dev]]></description>
     <link><![CDATA[https://salari.dev/writing/senior-ios-vs-tech-lead-interview/]]></link>
@@ -461,14 +469,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://www.swiftbysundell.com/]]></description>
     <link><![CDATA[https://www.swiftbysundell.com/articles/swift-statements-as-expressions]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.swiftbysundell.com/articles/swift-statements-as-expressions]]></guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[The Loss And Rebirth Of Identity]]></title>
-    <description><![CDATA[https://build.ms]]></description>
-    <link><![CDATA[https://build.ms/2026/11/30/the-loss-and-rebirth-of-identity/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://build.ms/2026/11/30/the-loss-and-rebirth-of-identity/]]></guid>
     <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
