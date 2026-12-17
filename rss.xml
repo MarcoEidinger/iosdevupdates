@@ -6,7 +6,31 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Thu, 17 Dec 2026 19:01:11 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 23:27:30 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[osatool and Script Decompiler]]></title>
+    <description><![CDATA[https://mjtsai.com/blog/]]></description>
+    <link><![CDATA[https://mjtsai.com/blog/2026/12/17/osatool-and-script-decompiler/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/17/osatool-and-script-decompiler/]]></guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Human-Made]]></title>
+    <description><![CDATA[https://www.neilmacy.co.uk/]]></description>
+    <link><![CDATA[https://www.neilmacy.co.uk/blog/human-made/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.neilmacy.co.uk/blog/human-made/]]></guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[undefined]]></title>
+    <description><![CDATA[https://ivanthinking.net/tags/ios-development/]]></description>
+    <link><![CDATA[https://ivanthinking.net/2026/12/17/its-250-on-christmas-eve-and-you-said/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://ivanthinking.net/2026/12/17/its-250-on-christmas-eve-and-you-said/]]></guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[A year of AI tooling, one breaking change at a time]]></title>
@@ -41,6 +65,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[Designing Domain Specific Profiles With Foundation Models]]></title>
+    <description><![CDATA[https://azamsharp.com/]]></description>
+    <link><![CDATA[https://azamsharp.com/2026/12/17/designing-domain-specific-profiles-with-foundation-models]]></link>
+    <guid isPermaLink="true"><![CDATA[https://azamsharp.com/2026/12/17/designing-domain-specific-profiles-with-foundation-models]]></guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[Using Module Selectors in Swift]]></title>
     <description><![CDATA[https://serialcoder.dev/]]></description>
     <link><![CDATA[https://serialcoder.dev/swift/using-module-selectors-in-swift/]]></link>
@@ -62,14 +94,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://www.theswift.dev/posts/export-a-swiftui-card-at-an-exact-pixel-size/]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/export-a-swiftui-card-at-an-exact-pixel-size/]]></guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[SpamSieve 3.3.3]]></title>
-    <description><![CDATA[https://mjtsai.com/blog/]]></description>
-    <link><![CDATA[https://mjtsai.com/blog/2026/12/16/spamsieve-3-3-3/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/16/spamsieve-3-3-3/]]></guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 <item>
@@ -297,14 +321,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Ready Time 3.15 and 3.16: Apple Watch, Alarms, Japanese]]></title>
-    <description><![CDATA[https://ivanthinking.net/tags/ios-development/]]></description>
-    <link><![CDATA[https://ivanthinking.net/2026/12/11/ready-time-3.15-and-3.16-apple-watch-alarms-japanese/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://ivanthinking.net/2026/12/11/ready-time-3.15-and-3.16-apple-watch-alarms-japanese/]]></guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Update all the things!]]></title>
     <description><![CDATA[https://mackuba.eu]]></description>
     <link><![CDATA[https://mackuba.eu/2026/12/11/update-all-the-things/]]></link>
@@ -453,22 +469,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://trevorturk.github.io]]></description>
     <link><![CDATA[https://trevorturk.github.io/chicago-is-not-your-location]]></link>
     <guid isPermaLink="true"><![CDATA[https://trevorturk.github.io/chicago-is-not-your-location]]></guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Super C80 is Here: Inspired by an iconic classic synth]]></title>
-    <description><![CDATA[https://audiokitpro.com/blog-2/]]></description>
-    <link><![CDATA[https://audiokitpro.com/releasedsuperc80/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://audiokitpro.com/releasedsuperc80/]]></guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Giving a small iPhone model the user's own data, measured]]></title>
-    <description><![CDATA[https://reza-bina.com]]></description>
-    <link><![CDATA[https://reza-bina.com/writing/on-device-model-business-facts/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://reza-bina.com/writing/on-device-model-business-facts/]]></guid>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
