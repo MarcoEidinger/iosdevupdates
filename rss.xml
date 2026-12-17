@@ -6,13 +6,61 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Thu, 17 Dec 2026 12:41:12 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 19:01:11 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[A year of AI tooling, one breaking change at a time]]></title>
+    <description><![CDATA[https://skarol.dev]]></description>
+    <link><![CDATA[https://skarol.dev/posts/a-year-of-ai-tooling]]></link>
+    <guid isPermaLink="true"><![CDATA[https://skarol.dev/posts/a-year-of-ai-tooling]]></guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[When "Full Screen" Is No Longer Under Your Control: Rethinking Modal Management from a Business Perspective]]></title>
+    <description><![CDATA[https://fatbobman.com/en/]]></description>
+    <link><![CDATA[https://fatbobman.com/en/posts/rethinking-modal-management-from-a-business-perspective/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://fatbobman.com/en/posts/rethinking-modal-management-from-a-business-perspective/]]></guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Introducing Langlot SDK - an on-device language engine for Apple and Android]]></title>
+    <description><![CDATA[https://danielsaidi.com/blog/]]></description>
+    <link><![CDATA[https://danielsaidi.com/blog/2026/12/17/introducing-langlot-sdk-an-on-device-language-engine-for-apple-and-android]]></link>
+    <guid isPermaLink="true"><![CDATA[https://danielsaidi.com/blog/2026/12/17/introducing-langlot-sdk-an-on-device-language-engine-for-apple-and-android]]></guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[The evolution of Siri integration on iOS]]></title>
     <description><![CDATA[https://nilcoalescing.com]]></description>
     <link><![CDATA[https://nilcoalescing.com/blog/TheEvolutionOfSiriIntegrationOnIOS]]></link>
     <guid isPermaLink="true"><![CDATA[https://nilcoalescing.com/blog/TheEvolutionOfSiriIntegrationOnIOS]]></guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Using Module Selectors in Swift]]></title>
+    <description><![CDATA[https://serialcoder.dev/]]></description>
+    <link><![CDATA[https://serialcoder.dev/swift/using-module-selectors-in-swift/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://serialcoder.dev/swift/using-module-selectors-in-swift/]]></guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[What are the Countermeasures?]]></title>
+    <description><![CDATA[https://www.massicotte.org/]]></description>
+    <link><![CDATA[https://massicotte.org/blog/countermeasures/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://massicotte.org/blog/countermeasures/]]></guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Export a SwiftUI Card at an Exact Pixel Size]]></title>
+    <description><![CDATA[https://www.theswift.dev]]></description>
+    <link><![CDATA[https://www.theswift.dev/posts/export-a-swiftui-card-at-an-exact-pixel-size/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/export-a-swiftui-card-at-an-exact-pixel-size/]]></guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -69,14 +117,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://samwize.com]]></description>
     <link><![CDATA[https://samwize.com/2026/12/16/github-pull-request-artifacts-make-agent-prs-readable/]]></link>
     <guid isPermaLink="true"><![CDATA[https://samwize.com/2026/12/16/github-pull-request-artifacts-make-agent-prs-readable/]]></guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[What Actually Belongs in AGENTS.md for a Swift App?]]></title>
-    <description><![CDATA[https://www.theswift.dev]]></description>
-    <link><![CDATA[https://www.theswift.dev/posts/test-agent-instructions-in-a-swift-project/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/test-agent-instructions-in-a-swift-project/]]></guid>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -329,6 +369,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[Focusing Our Compatibility Testing: Tagged Releases and Swift Versions]]></title>
+    <description><![CDATA[https://swiftpackageindex.com/blog]]></description>
+    <link><![CDATA[https://swiftpackageindex.com/blog/focusing-our-compatibility-testing-tagged-releases-and-swift-versions]]></link>
+    <guid isPermaLink="true"><![CDATA[https://swiftpackageindex.com/blog/focusing-our-compatibility-testing-tagged-releases-and-swift-versions]]></guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[Same product, five or fifty engineers. What changes?]]></title>
     <description><![CDATA[https://novinfard.medium.com]]></description>
     <link><![CDATA[https://levelup.gitconnected.com/same-product-five-or-fifty-engineers-what-changes-3fd5fbd815df?source=rss-6bca32d7b400------2]]></link>
@@ -422,54 +470,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://reza-bina.com/writing/on-device-model-business-facts/]]></link>
     <guid isPermaLink="true"><![CDATA[https://reza-bina.com/writing/on-device-model-business-facts/]]></guid>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[“Unable to type-check in reasonable time” in SwiftUI: what the compiler actually counts and how to…]]></title>
-    <description><![CDATA[https://quasaryy.medium.com]]></description>
-    <link><![CDATA[https://quasaryy.medium.com/unable-to-type-check-in-reasonable-time-in-swiftui-what-the-compiler-actually-counts-and-how-to-57bd484163d8?source=rss-2d4b2b0b78c7------2]]></link>
-    <guid isPermaLink="true"><![CDATA[https://quasaryy.medium.com/unable-to-type-check-in-reasonable-time-in-swiftui-what-the-compiler-actually-counts-and-how-to-57bd484163d8?source=rss-2d4b2b0b78c7------2]]></guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Google Play closed testing: 12 testers for 14 days]]></title>
-    <description><![CDATA[https://shahidhussain.dev/blog/]]></description>
-    <link><![CDATA[https://shahidhussain.dev/blog/google-play-closed-testing/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://shahidhussain.dev/blog/google-play-closed-testing/]]></guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Prefer Determinism, Then Measure It]]></title>
-    <description><![CDATA[https://alejandromp.com/development/]]></description>
-    <link><![CDATA[https://alejandromp.com/development/blog/prefer-determinism-then-measure-it]]></link>
-    <guid isPermaLink="true"><![CDATA[https://alejandromp.com/development/blog/prefer-determinism-then-measure-it]]></guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[DESIGN.md for mobile apps: a complete example for iOS and Android]]></title>
-    <description><![CDATA[https://www.appetiteui.com/blog]]></description>
-    <link><![CDATA[https://www.appetiteui.com/blog/design-md-mobile-app]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.appetiteui.com/blog/design-md-mobile-app]]></guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Give Your Ai Coding Agents Better Direction With Scaffolding]]></title>
-    <description><![CDATA[https://azamsharp.com/]]></description>
-    <link><![CDATA[https://azamsharp.com/2026/12/01/give-your-ai-coding-agents-better-direction-with-scaffolding]]></link>
-    <guid isPermaLink="true"><![CDATA[https://azamsharp.com/2026/12/01/give-your-ai-coding-agents-better-direction-with-scaffolding]]></guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[The power and limitations of using Swift statements as expressions]]></title>
-    <description><![CDATA[https://www.swiftbysundell.com/]]></description>
-    <link><![CDATA[https://www.swiftbysundell.com/articles/swift-statements-as-expressions]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.swiftbysundell.com/articles/swift-statements-as-expressions]]></guid>
-    <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
 </item>
 
 </channel>
