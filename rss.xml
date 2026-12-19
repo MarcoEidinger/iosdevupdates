@@ -6,7 +6,31 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Fri, 18 Dec 2026 23:28:26 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 04:16:29 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[Trying OpenPencil Instead of Paying $20/Month for Design MCP Tools]]></title>
+    <description><![CDATA[https://samwize.com]]></description>
+    <link><![CDATA[https://samwize.com/2026/12/19/trying-openpencil-as-a-free-design-mcp-tool/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://samwize.com/2026/12/19/trying-openpencil-as-a-free-design-mcp-tool/]]></guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[setActive(true) asks for the microphone now]]></title>
+    <description><![CDATA[https://en.kou-works.jp]]></description>
+    <link><![CDATA[https://en.kou-works.jp/blog/playandrecord-session-traps/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://en.kou-works.jp/blog/playandrecord-session-traps/]]></guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Why SwiftUI Draws on Every Tick, and What Moving Typetoon to Core Animation Really Cost]]></title>
+    <description><![CDATA[https://aleahim.com]]></description>
+    <link><![CDATA[https://aleahim.com/blog/why-swiftui-draws-on-every-tick/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://aleahim.com/blog/why-swiftui-draws-on-every-tick/]]></guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[Skydive]]></title>
@@ -49,7 +73,7 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Save the Right 1:30 a.m. Appointment in Swift]]></title>
+    <title><![CDATA[Book the Right 1:30 a.m. Shuttle in Swift]]></title>
     <description><![CDATA[https://www.theswift.dev]]></description>
     <link><![CDATA[https://www.theswift.dev/posts/resolve-a-local-appointment-time-before-saving-it/]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/resolve-a-local-appointment-time-before-saving-it/]]></guid>
@@ -169,14 +193,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[GitHub Pull Request Artifacts Make Agent PRs Readable Again]]></title>
-    <description><![CDATA[https://samwize.com]]></description>
-    <link><![CDATA[https://samwize.com/2026/12/16/github-pull-request-artifacts-make-agent-prs-readable/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://samwize.com/2026/12/16/github-pull-request-artifacts-make-agent-prs-readable/]]></guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Security in Vapor in the age of AI]]></title>
     <description><![CDATA[https://blog.vapor.codes]]></description>
     <link><![CDATA[https://blog.vapor.codes/posts/security-in-vapor-in-age-of-ai/]]></link>
@@ -237,14 +253,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://apps.advoss.de/en/blog.html]]></description>
     <link><![CDATA[https://apps.advoss.de/en/blog/2026/photos-on-your-tv-with-airplay.html]]></link>
     <guid isPermaLink="true"><![CDATA[https://apps.advoss.de/en/blog/2026/photos-on-your-tv-with-airplay.html]]></guid>
-    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Search per keystroke: 89 ms to 9 ms]]></title>
-    <description><![CDATA[https://en.kou-works.jp]]></description>
-    <link><![CDATA[https://en.kou-works.jp/blog/search-89ms-to-9ms/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://en.kou-works.jp/blog/search-89ms-to-9ms/]]></guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -421,14 +429,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://swiftrocks.com/]]></description>
     <link><![CDATA[https://swiftrocks.com/using-ssh-certificates-and-a-flipper-zero-for-homelab-access]]></link>
     <guid isPermaLink="true"><![CDATA[https://swiftrocks.com/using-ssh-certificates-and-a-flipper-zero-for-homelab-access]]></guid>
-    <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Why I Am Moving Typetoon from SwiftUI to Core Animation]]></title>
-    <description><![CDATA[https://aleahim.com]]></description>
-    <link><![CDATA[https://aleahim.com/blog/typetoon-on-real-hardware-120hz-and-5k/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://aleahim.com/blog/typetoon-on-real-hardware-120hz-and-5k/]]></guid>
     <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
