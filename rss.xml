@@ -6,7 +6,23 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Sun, 20 Dec 2026 19:53:27 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 23:11:50 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[How to use OpenAI and Anthropic completion APIs]]></title>
+    <description><![CDATA[https://onmyway133.com/]]></description>
+    <link><![CDATA[https://onmyway133.com/posts/how-to-use-openai-and-anthropic-completion-apis/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://onmyway133.com/posts/how-to-use-openai-and-anthropic-completion-apis/]]></guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Who you gonna call? 👻]]></title>
+    <description><![CDATA[https://mackuba.eu]]></description>
+    <link><![CDATA[https://mackuba.eu/2026/12/20/who-you-gonna-call/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mackuba.eu/2026/12/20/who-you-gonna-call/]]></guid>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[Stop Running bazel clean when benchmarking Analysis]]></title>
@@ -81,18 +97,18 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Grok Build Adds Mac VMs: iOS Agents Work End to End in the Cloud]]></title>
-    <description><![CDATA[https://www.thomashanning.com]]></description>
-    <link><![CDATA[https://www.thomashanning.com/grok-build-mac-vms/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.thomashanning.com/grok-build-mac-vms/]]></guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Swift Task Cancellation Shields - Finish Cleanup After Cancel]]></title>
     <description><![CDATA[https://www.sagarunagar.com/blog/tags/all/]]></description>
     <link><![CDATA[https://www.sagarunagar.com/blog/swift-task-cancellation-shields/]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.sagarunagar.com/blog/swift-task-cancellation-shields/]]></guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Grok Build Adds Mac VMs: iOS Agents Work End to End in the Cloud]]></title>
+    <description><![CDATA[https://www.thomashanning.com]]></description>
+    <link><![CDATA[https://www.thomashanning.com/grok-build-mac-vms/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.thomashanning.com/grok-build-mac-vms/]]></guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -313,14 +329,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[How to use Swift macro for MCP tool definition]]></title>
-    <description><![CDATA[https://onmyway133.com/]]></description>
-    <link><![CDATA[https://onmyway133.com/posts/how-to-use-swift-macro-for-mcp-tool-definition/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://onmyway133.com/posts/how-to-use-swift-macro-for-mcp-tool-definition/]]></guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[SwiftUI NavigationSplitView: Show Different Detail Views Depending on Sidebar Selection]]></title>
     <description><![CDATA[https://www.swiftdevjournal.com/]]></description>
     <link><![CDATA[https://swiftdevjournal.com/posts/split-view-different-detail-views/]]></link>
@@ -361,14 +369,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Update all the things!]]></title>
-    <description><![CDATA[https://mackuba.eu]]></description>
-    <link><![CDATA[https://mackuba.eu/2026/12/11/update-all-the-things/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mackuba.eu/2026/12/11/update-all-the-things/]]></guid>
-    <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Not Smarter, More Careful]]></title>
     <description><![CDATA[https://racecondition.software/]]></description>
     <link><![CDATA[https://racecondition.software/blog/unhobbling]]></link>
@@ -382,6 +382,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://elegantchaos.com/2026/12/10/trying-discord.html]]></link>
     <guid isPermaLink="true"><![CDATA[https://elegantchaos.com/2026/12/10/trying-discord.html]]></guid>
     <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[A prolific year]]></title>
+    <description><![CDATA[https://adamwulf.me/]]></description>
+    <link><![CDATA[https://adamwulf.me/2026/12/a-prolific-year/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://adamwulf.me/2026/12/a-prolific-year/]]></guid>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 <item>
@@ -461,14 +469,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://trevorturk.github.io]]></description>
     <link><![CDATA[https://trevorturk.github.io/chicago-is-not-your-location]]></link>
     <guid isPermaLink="true"><![CDATA[https://trevorturk.github.io/chicago-is-not-your-location]]></guid>
-    <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Super C80 is Here: Inspired by an iconic classic synth]]></title>
-    <description><![CDATA[https://audiokitpro.com/blog-2/]]></description>
-    <link><![CDATA[https://audiokitpro.com/releasedsuperc80/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://audiokitpro.com/releasedsuperc80/]]></guid>
     <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
