@@ -6,7 +6,39 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Mon, 21 Dec 2026 14:32:05 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 23:05:35 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[Japan to Get EU Third-Party Watch Features]]></title>
+    <description><![CDATA[https://mjtsai.com/blog/]]></description>
+    <link><![CDATA[https://mjtsai.com/blog/2026/12/21/japan-to-get-eu-third-party-watch-features/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/21/japan-to-get-eu-third-party-watch-features/]]></guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Why Does Xcode Show a Menu at the Top of the Storyboard Inspector?]]></title>
+    <description><![CDATA[https://www.swiftdevjournal.com/]]></description>
+    <link><![CDATA[https://swiftdevjournal.com/posts/storyboard-inspector-pane/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://swiftdevjournal.com/posts/storyboard-inspector-pane/]]></guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Little Memory 2.6: Emotion Icons and a Fix]]></title>
+    <description><![CDATA[https://ivanthinking.net/tags/ios-development/]]></description>
+    <link><![CDATA[https://ivanthinking.net/2026/12/21/little-memory-2.6-emotion-icons-and-a-fix/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://ivanthinking.net/2026/12/21/little-memory-2.6-emotion-icons-and-a-fix/]]></guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Declarative data pipelines with Swift result builders]]></title>
+    <description><![CDATA[https://www.swiftbysundell.com/]]></description>
+    <link><![CDATA[https://www.swiftbysundell.com/articles/declarative-data-pipelines-with-swift-result-builders]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.swiftbysundell.com/articles/declarative-data-pipelines-with-swift-result-builders]]></guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[Designing for AI: When Code Is No Longer Written Just for Humans - Fatbobman's Swift Weekly #167]]></title>
@@ -29,6 +61,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://onmyway133.com/]]></description>
     <link><![CDATA[https://onmyway133.com/posts/how-to-use-cloudflare/]]></link>
     <guid isPermaLink="true"><![CDATA[https://onmyway133.com/posts/how-to-use-cloudflare/]]></guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Using autonomous agents for code migrations]]></title>
+    <description><![CDATA[https://www.scottberrevoets.com/]]></description>
+    <link><![CDATA[https://scottberrevoets.com/2026/12/21/using-autonomous-agents-for-code-migrations/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://scottberrevoets.com/2026/12/21/using-autonomous-agents-for-code-migrations/]]></guid>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -137,14 +177,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[ Picking a selective testing strategy ]]></title>
-    <description><![CDATA[https://tuist.dev/]]></description>
-    <link><![CDATA[https://tuist.dev/blog/2026/12/19/selective-testing-strategies]]></link>
-    <guid isPermaLink="true"><![CDATA[https://tuist.dev/blog/2026/12/19/selective-testing-strategies]]></guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Swift Task Cancellation Shields - Finish Cleanup After Cancel]]></title>
     <description><![CDATA[https://www.sagarunagar.com/blog/tags/all/]]></description>
     <link><![CDATA[https://www.sagarunagar.com/blog/swift-task-cancellation-shields/]]></link>
@@ -153,18 +185,18 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Skydive]]></title>
-    <description><![CDATA[https://mjtsai.com/blog/]]></description>
-    <link><![CDATA[https://mjtsai.com/blog/2026/12/18/skydive/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/18/skydive/]]></guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <title><![CDATA[ Picking a selective testing strategy ]]></title>
+    <description><![CDATA[https://tuist.dev/]]></description>
+    <link><![CDATA[https://tuist.dev/blog/2026/12/19/selective-testing-strategies]]></link>
+    <guid isPermaLink="true"><![CDATA[https://tuist.dev/blog/2026/12/19/selective-testing-strategies]]></guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 <item>
-    <title><![CDATA[undefined]]></title>
-    <description><![CDATA[https://ivanthinking.net/tags/ios-development/]]></description>
-    <link><![CDATA[https://ivanthinking.net/2026/12/18/holograms-on-iphone-duo-using-eye-tracking-and/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://ivanthinking.net/2026/12/18/holograms-on-iphone-duo-using-eye-tracking-and/]]></guid>
+    <title><![CDATA[What happens inside a Dictionary lookup]]></title>
+    <description><![CDATA[https://arideno.com/]]></description>
+    <link><![CDATA[https://arideno.com/articles/hash-table/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://arideno.com/articles/hash-table/]]></guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -345,14 +377,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[SwiftUI NavigationSplitView: Show Different Detail Views Depending on Sidebar Selection]]></title>
-    <description><![CDATA[https://www.swiftdevjournal.com/]]></description>
-    <link><![CDATA[https://swiftdevjournal.com/posts/split-view-different-detail-views/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://swiftdevjournal.com/posts/split-view-different-detail-views/]]></guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Post-Quantum Cryptography on Apple Platforms]]></title>
     <description><![CDATA[https://nshipster.com]]></description>
     <link><![CDATA[https://nshipster.com/post-quantum-cryptography-on-apple-platforms]]></link>
@@ -441,35 +465,11 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[The shape of the code]]></title>
-    <description><![CDATA[https://www.scottberrevoets.com/]]></description>
-    <link><![CDATA[https://scottberrevoets.com/2026/12/07/the-shape-of-the-code/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://scottberrevoets.com/2026/12/07/the-shape-of-the-code/]]></guid>
-    <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Issue 099: Software Forges]]></title>
     <description><![CDATA[https://deprogrammaticaipsum.com/]]></description>
     <link><![CDATA[https://deprogrammaticaipsum.com/issue-99-software-forges/]]></link>
     <guid isPermaLink="true"><![CDATA[https://deprogrammaticaipsum.com/issue-99-software-forges/]]></guid>
     <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Program for One]]></title>
-    <description><![CDATA[https://ignorethecode.net/blog/]]></description>
-    <link><![CDATA[https://ignorethecode.net/blog/2026/12/06/program_for_one/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://ignorethecode.net/blog/2026/12/06/program_for_one/]]></guid>
-    <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[There is no I in the company anymore: one way to write code across every repo]]></title>
-    <description><![CDATA[https://swiftyfriday.com/]]></description>
-    <link><![CDATA[https://swiftyfriday.com/one-way-to-write-code/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://swiftyfriday.com/one-way-to-write-code/]]></guid>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 </channel>
