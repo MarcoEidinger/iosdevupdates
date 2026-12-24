@@ -6,13 +6,53 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Thu, 24 Dec 2026 05:19:04 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 19:52:13 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[PROLED XDR Eye Strain]]></title>
+    <description><![CDATA[https://mjtsai.com/blog/]]></description>
+    <link><![CDATA[https://mjtsai.com/blog/2026/12/24/proled-xdr-eye-strain/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/24/proled-xdr-eye-strain/]]></guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Trying Formal Methods in an iOS App With TLA+]]></title>
+    <description><![CDATA[https://samwize.com]]></description>
+    <link><![CDATA[https://samwize.com/2026/12/25/formal-methods-for-ios-with-tla-plus/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://samwize.com/2026/12/25/formal-methods-for-ios-with-tla-plus/]]></guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Read and change the current sheet detent in SwiftUI]]></title>
+    <description><![CDATA[https://nilcoalescing.com]]></description>
+    <link><![CDATA[https://nilcoalescing.com/blog/ReadAndChangeTheCurrentSheetDetentInSwiftUI]]></link>
+    <guid isPermaLink="true"><![CDATA[https://nilcoalescing.com/blog/ReadAndChangeTheCurrentSheetDetentInSwiftUI]]></guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[A One-Line Memory Leak in NativeWind Adds a Closure on Every Render. Here Is What It Costs.]]></title>
     <description><![CDATA[https://sairamkotha.hashnode.dev]]></description>
     <link><![CDATA[https://sairamkotha.hashnode.dev/nativewind-memory-leak-react-native]]></link>
     <guid isPermaLink="true"><![CDATA[https://sairamkotha.hashnode.dev/nativewind-memory-leak-react-native]]></guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[End Of An Era]]></title>
+    <description><![CDATA[https://www.highcaffeinecontent.com]]></description>
+    <link><![CDATA[https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era]]></guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[My First Swift Contribution: Reproducing a Bug Across Modules]]></title>
+    <description><![CDATA[https://www.theswift.dev]]></description>
+    <link><![CDATA[https://www.theswift.dev/posts/my-first-swift-contribution-compiling-two-modules/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/my-first-swift-contribution-compiling-two-modules/]]></guid>
     <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -25,10 +65,10 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[New Year wishes written in fireworks]]></title>
+    <title><![CDATA[Birthday wishes written in fireworks]]></title>
     <description><![CDATA[https://yorben.me]]></description>
-    <link><![CDATA[https://yorben.me/new-year/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://yorben.me/new-year/]]></guid>
+    <link><![CDATA[https://yorben.me/birthday/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://yorben.me/birthday/]]></guid>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -86,22 +126,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://ashfurrow.com/blog/thinking-different-with-agents/]]></link>
     <guid isPermaLink="true"><![CDATA[https://ashfurrow.com/blog/thinking-different-with-agents/]]></guid>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[How I Build Native iOS and Android Apps Solo With AI]]></title>
-    <description><![CDATA[https://www.theswift.dev]]></description>
-    <link><![CDATA[https://www.theswift.dev/posts/build-native-ios-and-android-apps-solo-with-ai/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/build-native-ios-and-android-apps-solo-with-ai/]]></guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Postfach 1.8.9]]></title>
-    <description><![CDATA[https://mjtsai.com/blog/]]></description>
-    <link><![CDATA[https://mjtsai.com/blog/2026/12/22/postfach-1-8-9/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/22/postfach-1-8-9/]]></guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 <item>
@@ -265,14 +289,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Trying OpenPencil Instead of Paying $20/Month for Design MCP Tools]]></title>
-    <description><![CDATA[https://samwize.com]]></description>
-    <link><![CDATA[https://samwize.com/2026/12/19/trying-openpencil-as-a-free-design-mcp-tool/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://samwize.com/2026/12/19/trying-openpencil-as-a-free-design-mcp-tool/]]></guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[App Ingredients]]></title>
     <description><![CDATA[https://blishtan.com/]]></description>
     <link><![CDATA[https://blishtan.com/posts/app-ingredients/]]></link>
@@ -353,14 +369,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[The evolution of Siri integration on iOS]]></title>
-    <description><![CDATA[https://nilcoalescing.com]]></description>
-    <link><![CDATA[https://nilcoalescing.com/blog/TheEvolutionOfSiriIntegrationOnIOS]]></link>
-    <guid isPermaLink="true"><![CDATA[https://nilcoalescing.com/blog/TheEvolutionOfSiriIntegrationOnIOS]]></guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Designing Domain Specific Profiles With Foundation Models]]></title>
     <description><![CDATA[https://azamsharp.com/]]></description>
     <link><![CDATA[https://azamsharp.com/2026/12/17/designing-domain-specific-profiles-with-foundation-models]]></link>
@@ -369,18 +377,18 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Using Module Selectors in Swift]]></title>
-    <description><![CDATA[https://serialcoder.dev/]]></description>
-    <link><![CDATA[https://serialcoder.dev/swift/using-module-selectors-in-swift/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://serialcoder.dev/swift/using-module-selectors-in-swift/]]></guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[What are the Countermeasures?]]></title>
     <description><![CDATA[https://www.massicotte.org/]]></description>
     <link><![CDATA[https://massicotte.org/blog/countermeasures/]]></link>
     <guid isPermaLink="true"><![CDATA[https://massicotte.org/blog/countermeasures/]]></guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Using Module Selectors in Swift]]></title>
+    <description><![CDATA[https://serialcoder.dev/]]></description>
+    <link><![CDATA[https://serialcoder.dev/swift/using-module-selectors-in-swift/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://serialcoder.dev/swift/using-module-selectors-in-swift/]]></guid>
     <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -441,10 +449,10 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Xcode 27.3's Claude Code Plugin Adds an xcodebuild Hook]]></title>
+    <title><![CDATA[iOS 27.3 Release Notes for Developers: What Changed]]></title>
     <description><![CDATA[https://blakecrosley.com/writing/series/apple-ecosystem]]></description>
-    <link><![CDATA[https://blakecrosley.com/blog/xcode-27-3-claude-code-plugin-hook]]></link>
-    <guid isPermaLink="true"><![CDATA[https://blakecrosley.com/blog/xcode-27-3-claude-code-plugin-hook]]></guid>
+    <link><![CDATA[https://blakecrosley.com/blog/ios-27-3-release-notes]]></link>
+    <guid isPermaLink="true"><![CDATA[https://blakecrosley.com/blog/ios-27-3-release-notes]]></guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -470,14 +478,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://mikezornek.com/posts/2026/12/ai-workflow-notes/]]></link>
     <guid isPermaLink="true"><![CDATA[https://mikezornek.com/posts/2026/12/ai-workflow-notes/]]></guid>
     <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Trying Out Discord]]></title>
-    <description><![CDATA[https://elegantchaos.com/news/]]></description>
-    <link><![CDATA[https://elegantchaos.com/2026/12/10/trying-discord.html]]></link>
-    <guid isPermaLink="true"><![CDATA[https://elegantchaos.com/2026/12/10/trying-discord.html]]></guid>
-    <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 </channel>
