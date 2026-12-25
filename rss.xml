@@ -6,7 +6,23 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Fri, 25 Dec 2026 13:24:38 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 19:49:23 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[Keep Two Thoughts Podcast 196 - Sales ]]></title>
+    <description><![CDATA[https://dimsumthinking.com]]></description>
+    <link><![CDATA[https://dimsumthinking.com/Podcast/2026/196Sales.html]]></link>
+    <guid isPermaLink="true"><![CDATA[https://dimsumthinking.com/Podcast/2026/196Sales.html]]></guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[SwiftUI Animations: Implicit, Explicit, Transitions, and Matched Geometry]]></title>
+    <description><![CDATA[https://medium.com/@dkvekariya]]></description>
+    <link><![CDATA[https://dkvekariya.medium.com/swiftui-animations-implicit-explicit-transitions-and-matched-geometry-867823153980?source=rss-6317b0b805bf------2]]></link>
+    <guid isPermaLink="true"><![CDATA[https://dkvekariya.medium.com/swiftui-animations-implicit-explicit-transitions-and-matched-geometry-867823153980?source=rss-6317b0b805bf------2]]></guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[How Usage Resets Work Differently Across Codex, Claude, and Antigravity]]></title>
@@ -337,14 +353,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[SwiftUI Layout System: HStack, VStack, ZStack, Grid, and Custom Layouts]]></title>
-    <description><![CDATA[https://medium.com/@dkvekariya]]></description>
-    <link><![CDATA[https://dkvekariya.medium.com/swiftui-layout-system-hstack-vstack-zstack-grid-and-custom-layouts-23fd19c7dcbe?source=rss-6317b0b805bf------2]]></link>
-    <guid isPermaLink="true"><![CDATA[https://dkvekariya.medium.com/swiftui-layout-system-hstack-vstack-zstack-grid-and-custom-layouts-23fd19c7dcbe?source=rss-6317b0b805bf------2]]></guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Don’t Give Your AI Agent the Keys to Your Mac]]></title>
     <description><![CDATA[https://appforce1.net/blog/]]></description>
     <link><![CDATA[https://appforce1.net/blog/dont-give-your-ai-agent-the-keys-to-your-mac]]></link>
@@ -449,10 +457,10 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Xcode 27.3's Claude Code Plugin Adds an xcodebuild Hook]]></title>
+    <title><![CDATA[iOS 27.3 Release Notes for Developers: What Changed]]></title>
     <description><![CDATA[https://blakecrosley.com/writing/series/apple-ecosystem]]></description>
-    <link><![CDATA[https://blakecrosley.com/blog/xcode-27-3-claude-code-plugin-hook]]></link>
-    <guid isPermaLink="true"><![CDATA[https://blakecrosley.com/blog/xcode-27-3-claude-code-plugin-hook]]></guid>
+    <link><![CDATA[https://blakecrosley.com/blog/ios-27-3-release-notes]]></link>
+    <guid isPermaLink="true"><![CDATA[https://blakecrosley.com/blog/ios-27-3-release-notes]]></guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -470,14 +478,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://appsdonewright.com/posts/the_pizza_was_not_two_pizzas/]]></link>
     <guid isPermaLink="true"><![CDATA[https://appsdonewright.com/posts/the_pizza_was_not_two_pizzas/]]></guid>
     <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[AI Workflow Notes, December 2026]]></title>
-    <description><![CDATA[https://mikezornek.com/]]></description>
-    <link><![CDATA[https://mikezornek.com/posts/2026/12/ai-workflow-notes/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mikezornek.com/posts/2026/12/ai-workflow-notes/]]></guid>
-    <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 </channel>
