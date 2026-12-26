@@ -6,7 +6,47 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Sat, 26 Dec 2026 04:58:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 18:48:18 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[Does this SwiftUI view need a view model?]]></title>
+    <description><![CDATA[https://roland.leth.ro/]]></description>
+    <link><![CDATA[https://roland.leth.ro/blog/tech/does-a-swiftui-view-need-a-view-model]]></link>
+    <guid isPermaLink="true"><![CDATA[https://roland.leth.ro/blog/tech/does-a-swiftui-view-need-a-view-model]]></guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Where 500 MB Goes: Every 1 MB of Live JavaScript Costs 2]]></title>
+    <description><![CDATA[https://sairamkotha.hashnode.dev]]></description>
+    <link><![CDATA[https://sairamkotha.hashnode.dev/hermes-heap-size-react-native-memory]]></link>
+    <guid isPermaLink="true"><![CDATA[https://sairamkotha.hashnode.dev/hermes-heap-size-react-native-memory]]></guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Agent Feedback]]></title>
+    <description><![CDATA[https://ashfurrow.com/]]></description>
+    <link><![CDATA[https://ashfurrow.com/blog/agent-feedback/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://ashfurrow.com/blog/agent-feedback/]]></guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[When is everyone off in 2027?]]></title>
+    <description><![CDATA[https://gvdb.dev/writing/]]></description>
+    <link><![CDATA[https://gvdb.dev/writing/public-holidays-in-2027/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://gvdb.dev/writing/public-holidays-in-2027/]]></guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Codable vs swift-serialization - Is It Worth Migrating Yet?]]></title>
+    <description><![CDATA[https://www.sagarunagar.com/blog/tags/all/]]></description>
+    <link><![CDATA[https://www.sagarunagar.com/blog/codable-vs-swift-serialization/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.sagarunagar.com/blog/codable-vs-swift-serialization/]]></guid>
+    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[Keep Two Thoughts Podcast 196 - Sales ]]></title>
@@ -33,6 +73,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[When git status runs an agent’s code]]></title>
+    <description><![CDATA[https://bgezer.com/writing/]]></description>
+    <link><![CDATA[https://bgezer.com/writing/agent-commits/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://bgezer.com/writing/agent-commits/]]></guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[Every WKWebView phones home to Apple]]></title>
     <description><![CDATA[http://lapcatsoftware.com/articles/index.html]]></description>
     <link><![CDATA[https://lapcatsoftware.com/articles/2026/12/7.html]]></link>
@@ -53,14 +101,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://nilcoalescing.com]]></description>
     <link><![CDATA[https://nilcoalescing.com/blog/ReadAndChangeTheCurrentSheetDetentInSwiftUI]]></link>
     <guid isPermaLink="true"><![CDATA[https://nilcoalescing.com/blog/ReadAndChangeTheCurrentSheetDetentInSwiftUI]]></guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[A One-Line Memory Leak in NativeWind Adds a Closure on Every Render. Here Is What It Costs.]]></title>
-    <description><![CDATA[https://sairamkotha.hashnode.dev]]></description>
-    <link><![CDATA[https://sairamkotha.hashnode.dev/nativewind-memory-leak-react-native]]></link>
-    <guid isPermaLink="true"><![CDATA[https://sairamkotha.hashnode.dev/nativewind-memory-leak-react-native]]></guid>
     <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -145,14 +185,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Thinking Different with Agents]]></title>
-    <description><![CDATA[https://ashfurrow.com/]]></description>
-    <link><![CDATA[https://ashfurrow.com/blog/thinking-different-with-agents/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://ashfurrow.com/blog/thinking-different-with-agents/]]></guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Every Dynamic Framework Costs You Launch Time. Here’s How to Stop Paying.]]></title>
     <description><![CDATA[https://soumyamahunt.medium.com/]]></description>
     <link><![CDATA[https://soumyamahunt.medium.com/every-dynamic-framework-costs-you-launch-time-heres-how-to-stop-paying-7c7fb7ded7be?source=rss-41d824adb39d------2]]></link>
@@ -165,14 +197,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://build.ms]]></description>
     <link><![CDATA[https://build.ms/2026/12/22/cant-we-just-make-rsi-illegal/]]></link>
     <guid isPermaLink="true"><![CDATA[https://build.ms/2026/12/22/cant-we-just-make-rsi-illegal/]]></guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Why my Next.js 404 pages returned 200]]></title>
-    <description><![CDATA[https://roland.leth.ro/]]></description>
-    <link><![CDATA[https://roland.leth.ro/blog/tech/why-my-next-js-404-pages-returned-200]]></link>
-    <guid isPermaLink="true"><![CDATA[https://roland.leth.ro/blog/tech/why-my-next-js-404-pages-returned-200]]></guid>
     <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -329,14 +353,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Swift Task Cancellation Shields - Finish Cleanup After Cancel]]></title>
-    <description><![CDATA[https://www.sagarunagar.com/blog/tags/all/]]></description>
-    <link><![CDATA[https://www.sagarunagar.com/blog/swift-task-cancellation-shields/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.sagarunagar.com/blog/swift-task-cancellation-shields/]]></guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[ Picking a selective testing strategy ]]></title>
     <description><![CDATA[https://tuist.dev/]]></description>
     <link><![CDATA[https://tuist.dev/blog/2026/12/19/selective-testing-strategies]]></link>
@@ -470,14 +486,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://nshipster.com/post-quantum-cryptography-on-apple-platforms]]></link>
     <guid isPermaLink="true"><![CDATA[https://nshipster.com/post-quantum-cryptography-on-apple-platforms]]></guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[The Pizza Was Not Two Pizzas]]></title>
-    <description><![CDATA[https://appsdonewright.com/posts/]]></description>
-    <link><![CDATA[https://appsdonewright.com/posts/the_pizza_was_not_two_pizzas/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://appsdonewright.com/posts/the_pizza_was_not_two_pizzas/]]></guid>
-    <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 </channel>
