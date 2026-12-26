@@ -12,13 +12,13 @@ jobs:
     runs-on: macos-latest
 
     steps:
-    - uses: actions/checkout@v4
-    - uses: actions/setup-node@v3
+    - uses: actions/checkout@v6
+    - uses: actions/setup-node@v6
       with:
         node-version: 16
     - name: Cache/Restore Mint packages
       id: mint-cache
-      uses: actions/cache@v4
+      uses: actions/cache@v5
       with:
           path: ${{ github.workspace }}/mint
           key: ${{ runner.os }}-mint-${{ hashFiles('**/Mintfile') }}
@@ -35,12 +35,12 @@ jobs:
         DEVELOPER_DIR: /Applications/Xcode_15.2.app/Contents/Developer
     - name: Copy blogs.json to content folder
       run: cp blogs.json content/
-    - uses: actions/upload-artifact@v4
+    - uses: actions/upload-artifact@v7
       with:
         name: blogs.json
         path: content/blogs.json
     - name: Cache node modules
-      uses: actions/cache@v4
+      uses: actions/cache@v5
       with:
         # npm cache files are stored in `~/.npm` on Linux/macOS
         path: ~/.npm
