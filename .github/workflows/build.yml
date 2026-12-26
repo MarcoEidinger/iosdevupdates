@@ -6,39 +6,41 @@ on:
     # Runs "At minute 0 past every 2nd hour." (see https://crontab.guru)
     - cron: '0 */2 * * *'
 
-jobs:
-  build:
+env:
+  OSMIUM_ATLAS_VERSION: 2.0.0
 
-    runs-on: macos-latest
+jobs:
+  aggregate:
+    runs-on: ubuntu-latest
+    container: swift:6.2
+    timeout-minutes: 30
+
+    steps:
+    - name: Build OsmiumAtlas ${{ env.OSMIUM_ATLAS_VERSION }}
+      run: |
+          git clone --depth 1 --branch "${OSMIUM_ATLAS_VERSION}" https://github.com/MarcoEidinger/OsmiumAtlas.git
+          cd OsmiumAtlas
+          swift build -c release --product iosdevdirectory
+    - name: Run command line tool
+      run: OsmiumAtlas/.build/release/iosdevdirectory > blogs.json
+    - uses: actions/upload-artifact@v7
+      with:
+        name: blogs.json
+        path: blogs.json
+
+  build:
+    needs: aggregate
+    runs-on: ubuntu-latest
 
     steps:
     - uses: actions/checkout@v6
     - uses: actions/setup-node@v6
       with:
         node-version: 16
-    - name: Cache/Restore Mint packages
-      id: mint-cache
-      uses: actions/cache@v5
-      with:
-          path: ${{ github.workspace }}/mint
-          key: ${{ runner.os }}-mint-${{ hashFiles('**/Mintfile') }}
-          restore-keys: ${{ runner.os }}-mint-
-    - name: Install package manager "Mint" to install and run Swift command line tool packages
-      run: |
-          brew upgrade mint || brew install mint || true
-    - name: Install command line tool (if not yet cached)
-      if: steps.mint-cache.outputs.cache-hit != 'true'
-      run: mint bootstrap
-    - name: Run command line tool
-      run: mint run --silent OsmiumAtlas > blogs.json
-      env:
-        DEVELOPER_DIR: /Applications/Xcode_15.2.app/Contents/Developer
-    - name: Copy blogs.json to content folder
-      run: cp blogs.json content/
-    - uses: actions/upload-artifact@v7
+    - uses: actions/download-artifact@v8
       with:
         name: blogs.json
-        path: content/blogs.json
+        path: content
     - name: Cache node modules
       uses: actions/cache@v5
       with:
