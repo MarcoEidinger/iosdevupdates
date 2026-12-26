@@ -6,7 +6,7 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Fri, 25 Dec 2026 23:48:15 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 04:58:00 +0000</lastBuildDate>
 
 <item>
     <title><![CDATA[Keep Two Thoughts Podcast 196 - Sales ]]></title>
@@ -329,18 +329,18 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[ Picking a selective testing strategy ]]></title>
-    <description><![CDATA[https://tuist.dev/]]></description>
-    <link><![CDATA[https://tuist.dev/blog/2026/12/19/selective-testing-strategies]]></link>
-    <guid isPermaLink="true"><![CDATA[https://tuist.dev/blog/2026/12/19/selective-testing-strategies]]></guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Swift Task Cancellation Shields - Finish Cleanup After Cancel]]></title>
     <description><![CDATA[https://www.sagarunagar.com/blog/tags/all/]]></description>
     <link><![CDATA[https://www.sagarunagar.com/blog/swift-task-cancellation-shields/]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.sagarunagar.com/blog/swift-task-cancellation-shields/]]></guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[ Picking a selective testing strategy ]]></title>
+    <description><![CDATA[https://tuist.dev/]]></description>
+    <link><![CDATA[https://tuist.dev/blog/2026/12/19/selective-testing-strategies]]></link>
+    <guid isPermaLink="true"><![CDATA[https://tuist.dev/blog/2026/12/19/selective-testing-strategies]]></guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
