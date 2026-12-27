@@ -6,7 +6,15 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Sun, 27 Dec 2026 04:45:33 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 12:49:05 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[New Year countdown with fireworks]]></title>
+    <description><![CDATA[https://yorben.me]]></description>
+    <link><![CDATA[https://yorben.me/new-year/countdown/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://yorben.me/new-year/countdown/]]></guid>
+    <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[How to use Python for Swift developer]]></title>
@@ -105,10 +113,26 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[PROLED XDR Eye Strain]]></title>
+    <description><![CDATA[https://mjtsai.com/blog/]]></description>
+    <link><![CDATA[https://mjtsai.com/blog/2026/12/24/proled-xdr-eye-strain/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/24/proled-xdr-eye-strain/]]></guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[Read and change the current sheet detent in SwiftUI]]></title>
     <description><![CDATA[https://nilcoalescing.com]]></description>
     <link><![CDATA[https://nilcoalescing.com/blog/ReadAndChangeTheCurrentSheetDetentInSwiftUI]]></link>
     <guid isPermaLink="true"><![CDATA[https://nilcoalescing.com/blog/ReadAndChangeTheCurrentSheetDetentInSwiftUI]]></guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[End Of An Era]]></title>
+    <description><![CDATA[https://www.highcaffeinecontent.com]]></description>
+    <link><![CDATA[https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era]]></guid>
     <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -125,14 +149,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://ivanthinking.net/tags/ios-development/]]></description>
     <link><![CDATA[https://ivanthinking.net/2026/12/23/been-getting-blocked-by-manual-testing-siri-ai/]]></link>
     <guid isPermaLink="true"><![CDATA[https://ivanthinking.net/2026/12/23/been-getting-blocked-by-manual-testing-siri-ai/]]></guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Birthday wishes written in fireworks]]></title>
-    <description><![CDATA[https://yorben.me]]></description>
-    <link><![CDATA[https://yorben.me/birthday/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://yorben.me/birthday/]]></guid>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -241,6 +257,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[Why Does Xcode Show a Menu at the Top of the Storyboard Inspector?]]></title>
+    <description><![CDATA[https://www.swiftdevjournal.com/]]></description>
+    <link><![CDATA[https://swiftdevjournal.com/posts/storyboard-inspector-pane/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://swiftdevjournal.com/posts/storyboard-inspector-pane/]]></guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[Declarative data pipelines with Swift result builders]]></title>
     <description><![CDATA[https://www.swiftbysundell.com/]]></description>
     <link><![CDATA[https://www.swiftbysundell.com/articles/declarative-data-pipelines-with-swift-result-builders]]></link>
@@ -261,14 +285,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://www.avanderlee.com]]></description>
     <link><![CDATA[https://www.avanderlee.com/ai-development/review-coding-agent-work-mac-mini-phone/]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.avanderlee.com/ai-development/review-coding-agent-work-mac-mini-phone/]]></guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Swift Bits: Reset Package Caches vs Resolve Package Versions in Xcode]]></title>
-    <description><![CDATA[https://antongubarenko.substack.com/]]></description>
-    <link><![CDATA[https://antongubarenko.substack.com/p/swift-bits-reset-package-caches-vs]]></link>
-    <guid isPermaLink="true"><![CDATA[https://antongubarenko.substack.com/p/swift-bits-reset-package-caches-vs]]></guid>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -417,26 +433,10 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Those Who Swift - Issue 297]]></title>
-    <description><![CDATA[https://thosewhoswift.substack.com/]]></description>
-    <link><![CDATA[https://thosewhoswift.substack.com/p/those-who-swift-issue-297]]></link>
-    <guid isPermaLink="true"><![CDATA[https://thosewhoswift.substack.com/p/those-who-swift-issue-297]]></guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[TONE3000]]></title>
     <description><![CDATA[http://shapeof.com/]]></description>
     <link><![CDATA[https://shapeof.com/archives/2026/12/tone3000.html]]></link>
     <guid isPermaLink="true"><![CDATA[https://shapeof.com/archives/2026/12/tone3000.html]]></guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Are app clips a total waste of time?]]></title>
-    <description><![CDATA[https://jacobbartlett.substack.com]]></description>
-    <link><![CDATA[https://blog.jacobstechtavern.com/p/bootstrap-viral-growth-using-app]]></link>
-    <guid isPermaLink="true"><![CDATA[https://blog.jacobstechtavern.com/p/bootstrap-viral-growth-using-app]]></guid>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -465,6 +465,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[Building SessionReady with Axminster]]></title>
+    <description><![CDATA[https://www.sicpers.info/]]></description>
+    <link><![CDATA[https://www.sicpers.info/2026/12/building-sessionready-with-axminster/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.sicpers.info/2026/12/building-sessionready-with-axminster/]]></guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[A focused tvOS button painted over my whole screen, and focusEffectDisabled didn't stop it]]></title>
     <description><![CDATA[https://mcmizzle.com/blog/]]></description>
     <link><![CDATA[https://mcmizzle.com/blog/tvos-button-focus-effect-wont-disable/]]></link>
@@ -473,19 +481,11 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[iOS 27.3 Release Notes for Developers: What Changed]]></title>
-    <description><![CDATA[https://blakecrosley.com/writing/series/apple-ecosystem]]></description>
-    <link><![CDATA[https://blakecrosley.com/blog/ios-27-3-release-notes]]></link>
-    <guid isPermaLink="true"><![CDATA[https://blakecrosley.com/blog/ios-27-3-release-notes]]></guid>
+    <title><![CDATA[Keeping track of Claude Code sessions with BX 2.0]]></title>
+    <description><![CDATA[https://holtwick.de/blog/]]></description>
+    <link><![CDATA[https://holtwick.de/blog/bx-agent-sessions]]></link>
+    <guid isPermaLink="true"><![CDATA[https://holtwick.de/blog/bx-agent-sessions]]></guid>
     <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Post-Quantum Cryptography on Apple Platforms]]></title>
-    <description><![CDATA[https://nshipster.com]]></description>
-    <link><![CDATA[https://nshipster.com/post-quantum-cryptography-on-apple-platforms]]></link>
-    <guid isPermaLink="true"><![CDATA[https://nshipster.com/post-quantum-cryptography-on-apple-platforms]]></guid>
-    <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 </channel>
