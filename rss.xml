@@ -6,7 +6,23 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Mon, 28 Dec 2026 15:48:08 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 00:31:17 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[End-of-year sale: 25% off Point-Free]]></title>
+    <description><![CDATA[https://www.pointfree.co/blog]]></description>
+    <link><![CDATA[https://www.pointfree.co/blog/posts/246-end-of-year-sale-25-off-point-free]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.pointfree.co/blog/posts/246-end-of-year-sale-25-off-point-free]]></guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Claude App’s “Umber Finch” Data Collection]]></title>
+    <description><![CDATA[https://mjtsai.com/blog/]]></description>
+    <link><![CDATA[https://mjtsai.com/blog/2026/12/28/claude-apps-umber-finch-data-collection/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/28/claude-apps-umber-finch-data-collection/]]></guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[2027: The Era of "I Didn't Know" Is Over - Fatbobman's Swift Weekly #168]]></title>
@@ -25,10 +41,26 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[2026 Year-in-Review]]></title>
+    <description><![CDATA[https://www.ioscoffeebreak.com/]]></description>
+    <link><![CDATA[https://www.ioscoffeebreak.com/issue/issue84]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.ioscoffeebreak.com/issue/issue84]]></guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[A desktop pet that keeps you studying]]></title>
     <description><![CDATA[https://yorben.me]]></description>
     <link><![CDATA[https://yorben.me/desktop-pet/]]></link>
     <guid isPermaLink="true"><![CDATA[https://yorben.me/desktop-pet/]]></guid>
+    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[pmset: Give Your Mac Working Hours]]></title>
+    <description><![CDATA[https://antongubarenko.substack.com/]]></description>
+    <link><![CDATA[https://antongubarenko.substack.com/p/pmset-give-your-mac-working-hours]]></link>
+    <guid isPermaLink="true"><![CDATA[https://antongubarenko.substack.com/p/pmset-give-your-mac-working-hours]]></guid>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -137,14 +169,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[End-of-year sale: 25% off your first year!]]></title>
-    <description><![CDATA[https://www.pointfree.co/blog]]></description>
-    <link><![CDATA[https://www.pointfree.co/blog/posts/245-end-of-year-sale-25-off-your-first-year]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.pointfree.co/blog/posts/245-end-of-year-sale-25-off-your-first-year]]></guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Codable vs swift-serialization - Is It Worth Migrating Yet?]]></title>
     <description><![CDATA[https://www.sagarunagar.com/blog/tags/all/]]></description>
     <link><![CDATA[https://www.sagarunagar.com/blog/codable-vs-swift-serialization/]]></link>
@@ -169,6 +193,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[Guideline 1.5: Developer information]]></title>
+    <description><![CDATA[https://mpacarroll.github.io/app-review-rescue-site/library/]]></description>
+    <link><![CDATA[https://mpacarroll.github.io/app-review-rescue-site/library/guideline-1-5/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mpacarroll.github.io/app-review-rescue-site/library/guideline-1-5/]]></guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[When git status runs an agent’s code]]></title>
     <description><![CDATA[https://bgezer.com/writing/]]></description>
     <link><![CDATA[https://bgezer.com/writing/agent-commits/]]></link>
@@ -185,26 +217,10 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[PROLED XDR Eye Strain]]></title>
-    <description><![CDATA[https://mjtsai.com/blog/]]></description>
-    <link><![CDATA[https://mjtsai.com/blog/2026/12/24/proled-xdr-eye-strain/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/24/proled-xdr-eye-strain/]]></guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Read and change the current sheet detent in SwiftUI]]></title>
     <description><![CDATA[https://nilcoalescing.com]]></description>
     <link><![CDATA[https://nilcoalescing.com/blog/ReadAndChangeTheCurrentSheetDetentInSwiftUI]]></link>
     <guid isPermaLink="true"><![CDATA[https://nilcoalescing.com/blog/ReadAndChangeTheCurrentSheetDetentInSwiftUI]]></guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[End Of An Era]]></title>
-    <description><![CDATA[https://www.highcaffeinecontent.com]]></description>
-    <link><![CDATA[https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era]]></guid>
     <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -265,14 +281,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[My Side Projects Became My Learning System]]></title>
-    <description><![CDATA[https://www.ioscoffeebreak.com/]]></description>
-    <link><![CDATA[https://www.ioscoffeebreak.com/issue/issue83]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.ioscoffeebreak.com/issue/issue83]]></guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Three pots, three timers: cooking with several timers]]></title>
     <description><![CDATA[https://apps.advoss.de/en/blog.html]]></description>
     <link><![CDATA[https://apps.advoss.de/en/blog/2026/three-pots-three-timers.html]]></link>
@@ -289,14 +297,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[En skrivare planerar inget bröllop]]></title>
-    <description><![CDATA[https://skagedal.tech/]]></description>
-    <link><![CDATA[https://skagedal.tech/posts/2026-12-22-en-skrivare-planerar-inget-brollop/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://skagedal.tech/posts/2026-12-22-en-skrivare-planerar-inget-brollop/]]></guid>
-    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[My Claude Code Setup for Run History: An Honest Reality Check]]></title>
     <description><![CDATA[https://www.thomashanning.com]]></description>
     <link><![CDATA[https://www.thomashanning.com/claude-code-setup-reality-check/]]></link>
@@ -305,18 +305,18 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[En skrivare planerar inget bröllop]]></title>
+    <description><![CDATA[https://skagedal.tech/]]></description>
+    <link><![CDATA[https://skagedal.tech/posts/2026-12-22-en-skrivare-planerar-inget-brollop/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://skagedal.tech/posts/2026-12-22-en-skrivare-planerar-inget-brollop/]]></guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[ATProto in Practice #2: XRPC APIs]]></title>
     <description><![CDATA[https://mackuba.eu]]></description>
     <link><![CDATA[https://mackuba.eu/2026/12/22/atproto-in-practice-xrpc/]]></link>
     <guid isPermaLink="true"><![CDATA[https://mackuba.eu/2026/12/22/atproto-in-practice-xrpc/]]></guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Why Does Xcode Show a Menu at the Top of the Storyboard Inspector?]]></title>
-    <description><![CDATA[https://www.swiftdevjournal.com/]]></description>
-    <link><![CDATA[https://swiftdevjournal.com/posts/storyboard-inspector-pane/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://swiftdevjournal.com/posts/storyboard-inspector-pane/]]></guid>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -465,6 +465,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[Those Who Swift - Issue 297]]></title>
+    <description><![CDATA[https://thosewhoswift.substack.com/]]></description>
+    <link><![CDATA[https://thosewhoswift.substack.com/p/those-who-swift-issue-297]]></link>
+    <guid isPermaLink="true"><![CDATA[https://thosewhoswift.substack.com/p/those-who-swift-issue-297]]></guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[TONE3000]]></title>
     <description><![CDATA[http://shapeof.com/]]></description>
     <link><![CDATA[https://shapeof.com/archives/2026/12/tone3000.html]]></link>
@@ -473,18 +481,10 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[How to check if a Mac app is notarized (Gatekeeper guide)]]></title>
-    <description><![CDATA[https://macappindex.com/blog]]></description>
-    <link><![CDATA[https://macappindex.com/blog/how-to-check-if-mac-app-is-notarized-gatekeeper?utm_source=macappindex.com&utm_medium=rss]]></link>
-    <guid isPermaLink="true"><![CDATA[https://macappindex.com/blog/how-to-check-if-mac-app-is-notarized-gatekeeper?utm_source=macappindex.com&utm_medium=rss]]></guid>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Translatable Info.plst keys]]></title>
-    <description><![CDATA[https://jjrscott.com/]]></description>
-    <link><![CDATA[https://jjrscott.com/localisated-infoplist-keys/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://jjrscott.com/localisated-infoplist-keys/]]></guid>
+    <title><![CDATA[Are app clips a total waste of time?]]></title>
+    <description><![CDATA[https://jacobbartlett.substack.com]]></description>
+    <link><![CDATA[https://blog.jacobstechtavern.com/p/bootstrap-viral-growth-using-app]]></link>
+    <guid isPermaLink="true"><![CDATA[https://blog.jacobstechtavern.com/p/bootstrap-viral-growth-using-app]]></guid>
     <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
