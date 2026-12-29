@@ -6,13 +6,61 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Tue, 29 Dec 2026 17:48:22 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:14:42 +0000</lastBuildDate>
 
 <item>
-    <title><![CDATA[▸ dav1d 1.6.0]]></title>
+    <title><![CDATA[How to use Kotlin for Swift developer]]></title>
+    <description><![CDATA[https://onmyway133.com/]]></description>
+    <link><![CDATA[https://onmyway133.com/posts/how-to-use-kotlin-for-swift-developer/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://onmyway133.com/posts/how-to-use-kotlin-for-swift-developer/]]></guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Nobody Knows What to Call an MCP]]></title>
+    <description><![CDATA[https://allenpike.com/]]></description>
+    <link><![CDATA[https://www.allenpike.com/2026/how-mcps-became-connectors]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.allenpike.com/2026/how-mcps-became-connectors]]></guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[AirPods Pro 3 Consuming GBs of System Data]]></title>
+    <description><![CDATA[https://mjtsai.com/blog/]]></description>
+    <link><![CDATA[https://mjtsai.com/blog/2026/12/29/airpods-pro-3-consuming-gbs-of-system-data/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/29/airpods-pro-3-consuming-gbs-of-system-data/]]></guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Harbinger]]></title>
+    <description><![CDATA[https://jacobzivandesign.com/technology/]]></description>
+    <link><![CDATA[https://jacobzivandesign.com/technology/harbinger]]></link>
+    <guid isPermaLink="true"><![CDATA[https://jacobzivandesign.com/technology/harbinger]]></guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Super 808 is here]]></title>
+    <description><![CDATA[https://audiokitpro.com/blog-2/]]></description>
+    <link><![CDATA[https://audiokitpro.com/releasedsuper808/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://audiokitpro.com/releasedsuper808/]]></guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[▸ Asahi Linux's Linux 7.4 Progress Report]]></title>
     <description><![CDATA[https://deallocatedobjects.com/]]></description>
-    <link><![CDATA[https://deallocatedobjects.com/posts/dav1d-1-6-0]]></link>
-    <guid isPermaLink="true"><![CDATA[https://deallocatedobjects.com/posts/dav1d-1-6-0]]></guid>
+    <link><![CDATA[https://deallocatedobjects.com/posts/asahi-linuxs-linux-7-4-progress-report]]></link>
+    <guid isPermaLink="true"><![CDATA[https://deallocatedobjects.com/posts/asahi-linuxs-linux-7-4-progress-report]]></guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Incoming canvas events across AppKit and UIKit]]></title>
+    <description><![CDATA[https://www.amyworrall.com]]></description>
+    <link><![CDATA[https://www.amyworrall.com/blog/incoming-canvas-events-across-appkit-and-uikit]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.amyworrall.com/blog/incoming-canvas-events-across-appkit-and-uikit]]></guid>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -113,14 +161,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Claude App’s “Umber Finch” Data Collection]]></title>
-    <description><![CDATA[https://mjtsai.com/blog/]]></description>
-    <link><![CDATA[https://mjtsai.com/blog/2026/12/28/claude-apps-umber-finch-data-collection/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/28/claude-apps-umber-finch-data-collection/]]></guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[2027: The Era of "I Didn't Know" Is Over - Fatbobman's Swift Weekly #168]]></title>
     <description><![CDATA[https://fatbobman.com/en/]]></description>
     <link><![CDATA[https://fatbobman.com/en/weekly/issue-168/]]></link>
@@ -149,14 +189,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://yorben.me]]></description>
     <link><![CDATA[https://yorben.me/desktop-pet/]]></link>
     <guid isPermaLink="true"><![CDATA[https://yorben.me/desktop-pet/]]></guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[pmset: Give Your Mac Working Hours]]></title>
-    <description><![CDATA[https://antongubarenko.substack.com/]]></description>
-    <link><![CDATA[https://antongubarenko.substack.com/p/pmset-give-your-mac-working-hours]]></link>
-    <guid isPermaLink="true"><![CDATA[https://antongubarenko.substack.com/p/pmset-give-your-mac-working-hours]]></guid>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -225,14 +257,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[How to use Python for Swift developer]]></title>
-    <description><![CDATA[https://onmyway133.com/]]></description>
-    <link><![CDATA[https://onmyway133.com/posts/how-to-use-python-for-swift-developer/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://onmyway133.com/posts/how-to-use-python-for-swift-developer/]]></guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Agent Feedback]]></title>
     <description><![CDATA[https://ashfurrow.com/]]></description>
     <link><![CDATA[https://ashfurrow.com/blog/agent-feedback/]]></link>
@@ -285,6 +309,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://nilcoalescing.com]]></description>
     <link><![CDATA[https://nilcoalescing.com/blog/ReadAndChangeTheCurrentSheetDetentInSwiftUI]]></link>
     <guid isPermaLink="true"><![CDATA[https://nilcoalescing.com/blog/ReadAndChangeTheCurrentSheetDetentInSwiftUI]]></guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[End Of An Era]]></title>
+    <description><![CDATA[https://www.highcaffeinecontent.com]]></description>
+    <link><![CDATA[https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era]]></guid>
     <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -361,6 +393,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[Why Does Xcode Show a Menu at the Top of the Storyboard Inspector?]]></title>
+    <description><![CDATA[https://www.swiftdevjournal.com/]]></description>
+    <link><![CDATA[https://swiftdevjournal.com/posts/storyboard-inspector-pane/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://swiftdevjournal.com/posts/storyboard-inspector-pane/]]></guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[Declarative data pipelines with Swift result builders]]></title>
     <description><![CDATA[https://www.swiftbysundell.com/]]></description>
     <link><![CDATA[https://www.swiftbysundell.com/articles/declarative-data-pipelines-with-swift-result-builders]]></link>
@@ -417,6 +457,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[SF Symbols are more than just tinted icons]]></title>
+    <description><![CDATA[https://mzeeshan.me/blog]]></description>
+    <link><![CDATA[https://mzeeshan.me/blog/sf-symbols-swiftui]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mzeeshan.me/blog/sf-symbols-swiftui]]></guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[How to separate a tab from the tab bar in SwiftUI]]></title>
     <description><![CDATA[https://sarunw.com]]></description>
     <link><![CDATA[https://sarunw.com/posts/swiftui-tab-role-prominent/]]></link>
@@ -433,59 +481,11 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[SF Symbols are more than just tinted icons]]></title>
-    <description><![CDATA[https://mzeeshan.me/blog]]></description>
-    <link><![CDATA[https://mzeeshan.me/blog/sf-symbols-swiftui]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mzeeshan.me/blog/sf-symbols-swiftui]]></guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Don’t Give Your AI Agent the Keys to Your Mac]]></title>
     <description><![CDATA[https://appforce1.net/blog/]]></description>
     <link><![CDATA[https://appforce1.net/blog/dont-give-your-ai-agent-the-keys-to-your-mac]]></link>
     <guid isPermaLink="true"><![CDATA[https://appforce1.net/blog/dont-give-your-ai-agent-the-keys-to-your-mac]]></guid>
     <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Human-Made]]></title>
-    <description><![CDATA[https://www.neilmacy.co.uk/]]></description>
-    <link><![CDATA[https://www.neilmacy.co.uk/blog/human-made/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.neilmacy.co.uk/blog/human-made/]]></guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[A year of AI tooling, one breaking change at a time]]></title>
-    <description><![CDATA[https://skarol.dev]]></description>
-    <link><![CDATA[https://skarol.dev/posts/a-year-of-ai-tooling]]></link>
-    <guid isPermaLink="true"><![CDATA[https://skarol.dev/posts/a-year-of-ai-tooling]]></guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Introducing Langlot SDK - an on-device language engine for Apple and Android]]></title>
-    <description><![CDATA[https://danielsaidi.com/blog/]]></description>
-    <link><![CDATA[https://danielsaidi.com/blog/2026/12/17/introducing-langlot-sdk-an-on-device-language-engine-for-apple-and-android]]></link>
-    <guid isPermaLink="true"><![CDATA[https://danielsaidi.com/blog/2026/12/17/introducing-langlot-sdk-an-on-device-language-engine-for-apple-and-android]]></guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Designing Domain Specific Profiles With Foundation Models]]></title>
-    <description><![CDATA[https://azamsharp.com/]]></description>
-    <link><![CDATA[https://azamsharp.com/2026/12/17/designing-domain-specific-profiles-with-foundation-models.html]]></link>
-    <guid isPermaLink="true"><![CDATA[https://azamsharp.com/2026/12/17/designing-domain-specific-profiles-with-foundation-models.html]]></guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Using Module Selectors in Swift]]></title>
-    <description><![CDATA[https://serialcoder.dev/]]></description>
-    <link><![CDATA[https://serialcoder.dev/swift/using-module-selectors-in-swift/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://serialcoder.dev/swift/using-module-selectors-in-swift/]]></guid>
-    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 </channel>
