@@ -6,13 +6,45 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Wed, 30 Dec 2026 05:22:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 13:50:11 +0000</lastBuildDate>
 
 <item>
-    <title><![CDATA[A 12-Megapixel Photo Costs On-Device AI 147 Tokens. Here's What Gets Lost.]]></title>
+    <title><![CDATA[2026 in review]]></title>
+    <description><![CDATA[https://appforce1.net/blog/]]></description>
+    <link><![CDATA[https://appforce1.net/blog/2026-in-review]]></link>
+    <guid isPermaLink="true"><![CDATA[https://appforce1.net/blog/2026-in-review]]></guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[iPhone Duo, Six Weeks In: What the Real Hardware Changed]]></title>
+    <description><![CDATA[https://www.stphndxn.com/]]></description>
+    <link><![CDATA[https://dxn.studio/blog/iphone-duo-six-weeks-in-what-the-real-hardware-changed/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://dxn.studio/blog/iphone-duo-six-weeks-in-what-the-real-hardware-changed/]]></guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Before You Unpack: Check Your Vacation Rental's Wi-Fi for Cameras with SpyAlert]]></title>
+    <description><![CDATA[https://acgao.com/tag/blog/]]></description>
+    <link><![CDATA[https://acgao.com/before-you-unpack-check-your-vacation-rentals-wi-fi-for-cameras-with-spyalert/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://acgao.com/before-you-unpack-check-your-vacation-rentals-wi-fi-for-cameras-with-spyalert/]]></guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Switching Singapore Buses to Apple's Managed Background Assets]]></title>
+    <description><![CDATA[https://stuartbreckenridge.net/]]></description>
+    <link><![CDATA[https://stuartbreckenridge.net/2026-12-30-switching-singapore-buses-to-apples-managed-background-assets/?utm_source=rss&utm_medium=feed]]></link>
+    <guid isPermaLink="true"><![CDATA[https://stuartbreckenridge.net/2026-12-30-switching-singapore-buses-to-apples-managed-background-assets/?utm_source=rss&utm_medium=feed]]></guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[I Added AI Search to a React Native App. Plain Word Search Still Beat It.]]></title>
     <description><![CDATA[https://sairamkotha.hashnode.dev]]></description>
-    <link><![CDATA[https://sairamkotha.hashnode.dev/on-device-ai-image-tokens-react-native]]></link>
-    <guid isPermaLink="true"><![CDATA[https://sairamkotha.hashnode.dev/on-device-ai-image-tokens-react-native]]></guid>
+    <link><![CDATA[https://sairamkotha.hashnode.dev/on-device-semantic-search-react-native]]></link>
+    <guid isPermaLink="true"><![CDATA[https://sairamkotha.hashnode.dev/on-device-semantic-search-react-native]]></guid>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -29,6 +61,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://bgezer.com/writing/]]></description>
     <link><![CDATA[https://bgezer.com/writing/open-house-system/]]></link>
     <guid isPermaLink="true"><![CDATA[https://bgezer.com/writing/open-house-system/]]></guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[One Repository for Swift, Kotlin and a Coding Agent]]></title>
+    <description><![CDATA[https://www.theswift.dev]]></description>
+    <link><![CDATA[https://www.theswift.dev/posts/one-repository-for-swift-kotlin-and-a-coding-agent/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/one-repository-for-swift-kotlin-and-a-coding-agent/]]></guid>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -61,14 +101,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://mjtsai.com/blog/]]></description>
     <link><![CDATA[https://mjtsai.com/blog/2026/12/29/airpods-pro-3-consuming-gbs-of-system-data/]]></link>
     <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/29/airpods-pro-3-consuming-gbs-of-system-data/]]></guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[I answered the call]]></title>
-    <description><![CDATA[https://appforce1.net/blog/]]></description>
-    <link><![CDATA[https://appforce1.net/blog/i-answered-the-call]]></link>
-    <guid isPermaLink="true"><![CDATA[https://appforce1.net/blog/i-answered-the-call]]></guid>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -169,14 +201,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Grade a Trivia Answer Without Losing What the Player Knew]]></title>
-    <description><![CDATA[https://www.theswift.dev]]></description>
-    <link><![CDATA[https://www.theswift.dev/posts/magical-trivia-grade-what-the-player-meant/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/magical-trivia-grade-what-the-player-meant/]]></guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[2026 in Review: iOS, iOS Development and Agentic Coding]]></title>
     <description><![CDATA[https://www.thomashanning.com]]></description>
     <link><![CDATA[https://www.thomashanning.com/2026-in-review/]]></link>
@@ -213,14 +237,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://yorben.me]]></description>
     <link><![CDATA[https://yorben.me/desktop-pet/]]></link>
     <guid isPermaLink="true"><![CDATA[https://yorben.me/desktop-pet/]]></guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Gobbler for Mac (Beta)]]></title>
-    <description><![CDATA[https://stuartbreckenridge.net/]]></description>
-    <link><![CDATA[https://stuartbreckenridge.net/2026-12-28-gobbler-for-mac-beta/?utm_source=rss&utm_medium=feed]]></link>
-    <guid isPermaLink="true"><![CDATA[https://stuartbreckenridge.net/2026-12-28-gobbler-for-mac-beta/?utm_source=rss&utm_medium=feed]]></guid>
     <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -361,14 +377,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Your Friends Are Already Here. Start a Tank Battle with Tanks-a-Lot.]]></title>
-    <description><![CDATA[https://acgao.com/tag/blog/]]></description>
-    <link><![CDATA[https://acgao.com/your-friends-are-already-here-start-a-tank-battle-with-tanks-a-lot/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://acgao.com/your-friends-are-already-here-start-a-tank-battle-with-tanks-a-lot/]]></guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[My software factory on Orca: the series]]></title>
     <description><![CDATA[https://juanpecatalan.com/blog/]]></description>
     <link><![CDATA[https://juanpecatalan.com/blog/software-factory-series/]]></link>
@@ -477,14 +485,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://mzeeshan.me/blog]]></description>
     <link><![CDATA[https://mzeeshan.me/blog/sf-symbols-swiftui]]></link>
     <guid isPermaLink="true"><![CDATA[https://mzeeshan.me/blog/sf-symbols-swiftui]]></guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[How to separate a tab from the tab bar in SwiftUI]]></title>
-    <description><![CDATA[https://sarunw.com]]></description>
-    <link><![CDATA[https://sarunw.com/posts/swiftui-tab-role-prominent/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://sarunw.com/posts/swiftui-tab-role-prominent/]]></guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
