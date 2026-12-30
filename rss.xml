@@ -6,13 +6,53 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Wed, 30 Dec 2026 13:50:11 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 20:37:27 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[▸ Parsing JSON On GPUs With Prefix Scans]]></title>
+    <description><![CDATA[https://deallocatedobjects.com/]]></description>
+    <link><![CDATA[https://deallocatedobjects.com/posts/parsing-json-on-gpus-with-prefix-scans]]></link>
+    <guid isPermaLink="true"><![CDATA[https://deallocatedobjects.com/posts/parsing-json-on-gpus-with-prefix-scans]]></guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[The Mac I Want is Linux]]></title>
+    <description><![CDATA[https://ignorethecode.net/blog/]]></description>
+    <link><![CDATA[https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/]]></guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Reflection]]></title>
+    <description><![CDATA[https://www.natashatherobot.com/]]></description>
+    <link><![CDATA[https://www.natashatherobot.com/p/reflection]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.natashatherobot.com/p/reflection]]></guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[bazel shutdown (for Now)]]></title>
+    <description><![CDATA[https://adincebic.com]]></description>
+    <link><![CDATA[https://adincebic.com/2026/12/30/bazel-shutdown-for-now.html]]></link>
+    <guid isPermaLink="true"><![CDATA[https://adincebic.com/2026/12/30/bazel-shutdown-for-now.html]]></guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[2026 in review]]></title>
     <description><![CDATA[https://appforce1.net/blog/]]></description>
     <link><![CDATA[https://appforce1.net/blog/2026-in-review]]></link>
     <guid isPermaLink="true"><![CDATA[https://appforce1.net/blog/2026-in-review]]></guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Tech Lead, Product Owner, QA]]></title>
+    <description><![CDATA[https://build.ms]]></description>
+    <link><![CDATA[https://build.ms/2026/12/30/tech-lead-product-owner-qa/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://build.ms/2026/12/30/tech-lead-product-owner-qa/]]></guid>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -121,14 +161,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[▸ Asahi Linux's Linux 7.4 Progress Report]]></title>
-    <description><![CDATA[https://deallocatedobjects.com/]]></description>
-    <link><![CDATA[https://deallocatedobjects.com/posts/asahi-linuxs-linux-7-4-progress-report]]></link>
-    <guid isPermaLink="true"><![CDATA[https://deallocatedobjects.com/posts/asahi-linuxs-linux-7-4-progress-report]]></guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Incoming canvas events across AppKit and UIKit]]></title>
     <description><![CDATA[https://www.amyworrall.com]]></description>
     <link><![CDATA[https://www.amyworrall.com/blog/incoming-canvas-events-across-appkit-and-uikit]]></link>
@@ -141,14 +173,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://dimsumthinking.com]]></description>
     <link><![CDATA[https://dimsumthinking.com/Newsletter/2026/353/]]></link>
     <guid isPermaLink="true"><![CDATA[https://dimsumthinking.com/Newsletter/2026/353/]]></guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[The Models Really Do Want to Learn]]></title>
-    <description><![CDATA[https://build.ms]]></description>
-    <link><![CDATA[https://build.ms/notes/2026/12/29/the-models-want-to-learn/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://build.ms/notes/2026/12/29/the-models-want-to-learn/]]></guid>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -277,14 +301,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://aplus.rs/categories/iosdev/]]></description>
     <link><![CDATA[https://aplus.rs/2026/missing-layout-margins/]]></link>
     <guid isPermaLink="true"><![CDATA[https://aplus.rs/2026/missing-layout-margins/]]></guid>
-    <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Running Swift on Android with Bazel]]></title>
-    <description><![CDATA[https://adincebic.com]]></description>
-    <link><![CDATA[https://adincebic.com/2026/12/27/running-swift-on-android-with.html]]></link>
-    <guid isPermaLink="true"><![CDATA[https://adincebic.com/2026/12/27/running-swift-on-android-with.html]]></guid>
     <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -469,22 +485,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://hboon.com/]]></description>
     <link><![CDATA[https://hboon.com/let-your-coding-agent-see-the-browser-failure-before-it-edits-code/]]></link>
     <guid isPermaLink="true"><![CDATA[https://hboon.com/let-your-coding-agent-see-the-browser-failure-before-it-edits-code/]]></guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[App Ingredients]]></title>
-    <description><![CDATA[https://blishtan.com/]]></description>
-    <link><![CDATA[https://blishtan.com/posts/app-ingredients/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://blishtan.com/posts/app-ingredients/]]></guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[SF Symbols are more than just tinted icons]]></title>
-    <description><![CDATA[https://mzeeshan.me/blog]]></description>
-    <link><![CDATA[https://mzeeshan.me/blog/sf-symbols-swiftui]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mzeeshan.me/blog/sf-symbols-swiftui]]></guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
