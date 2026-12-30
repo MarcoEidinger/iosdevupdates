@@ -6,7 +6,39 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Tue, 29 Dec 2026 23:14:42 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 05:22:00 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[A 12-Megapixel Photo Costs On-Device AI 147 Tokens. Here's What Gets Lost.]]></title>
+    <description><![CDATA[https://sairamkotha.hashnode.dev]]></description>
+    <link><![CDATA[https://sairamkotha.hashnode.dev/on-device-ai-image-tokens-react-native]]></link>
+    <guid isPermaLink="true"><![CDATA[https://sairamkotha.hashnode.dev/on-device-ai-image-tokens-react-native]]></guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[What your app looks like on iPhone Duo if you change nothing]]></title>
+    <description><![CDATA[https://www.appetiteui.com/blog]]></description>
+    <link><![CDATA[https://www.appetiteui.com/blog/iphone-duo-app-without-changes]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.appetiteui.com/blog/iphone-duo-app-without-changes]]></guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[An LLM pipeline for property ads: a system design]]></title>
+    <description><![CDATA[https://bgezer.com/writing/]]></description>
+    <link><![CDATA[https://bgezer.com/writing/open-house-system/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://bgezer.com/writing/open-house-system/]]></guid>
+    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[My 2027 running goal]]></title>
+    <description><![CDATA[https://www.neilmacy.co.uk/]]></description>
+    <link><![CDATA[https://www.neilmacy.co.uk/blog/my-2027-running-goal/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.neilmacy.co.uk/blog/my-2027-running-goal/]]></guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[How to use Kotlin for Swift developer]]></title>
@@ -29,6 +61,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://mjtsai.com/blog/]]></description>
     <link><![CDATA[https://mjtsai.com/blog/2026/12/29/airpods-pro-3-consuming-gbs-of-system-data/]]></link>
     <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/29/airpods-pro-3-consuming-gbs-of-system-data/]]></guid>
+    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[I answered the call]]></title>
+    <description><![CDATA[https://appforce1.net/blog/]]></description>
+    <link><![CDATA[https://appforce1.net/blog/i-answered-the-call]]></link>
+    <guid isPermaLink="true"><![CDATA[https://appforce1.net/blog/i-answered-the-call]]></guid>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -73,14 +113,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[React Native vs SwiftUI Memory: I Measured Both, and the Worst Result Wasn't React Native]]></title>
-    <description><![CDATA[https://sairamkotha.hashnode.dev]]></description>
-    <link><![CDATA[https://sairamkotha.hashnode.dev/react-native-vs-swiftui-memory]]></link>
-    <guid isPermaLink="true"><![CDATA[https://sairamkotha.hashnode.dev/react-native-vs-swiftui-memory]]></guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[The Models Really Do Want to Learn]]></title>
     <description><![CDATA[https://build.ms]]></description>
     <link><![CDATA[https://build.ms/notes/2026/12/29/the-models-want-to-learn/]]></link>
@@ -109,14 +141,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://arideno.com/]]></description>
     <link><![CDATA[https://arideno.com/articles/inline-array/]]></link>
     <guid isPermaLink="true"><![CDATA[https://arideno.com/articles/inline-array/]]></guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[How much sun does a “bright” flat get?]]></title>
-    <description><![CDATA[https://bgezer.com/writing/]]></description>
-    <link><![CDATA[https://bgezer.com/writing/bright/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://bgezer.com/writing/bright/]]></guid>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -345,14 +369,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[How to build an iOS app with Codex]]></title>
-    <description><![CDATA[https://www.appetiteui.com/blog]]></description>
-    <link><![CDATA[https://www.appetiteui.com/blog/build-ios-app-with-codex]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.appetiteui.com/blog/build-ios-app-with-codex]]></guid>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[My software factory on Orca: the series]]></title>
     <description><![CDATA[https://juanpecatalan.com/blog/]]></description>
     <link><![CDATA[https://juanpecatalan.com/blog/software-factory-series/]]></link>
@@ -470,22 +486,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://sarunw.com/posts/swiftui-tab-role-prominent/]]></link>
     <guid isPermaLink="true"><![CDATA[https://sarunw.com/posts/swiftui-tab-role-prominent/]]></guid>
     <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Picking a selective testing strategy]]></title>
-    <description><![CDATA[https://tuist.dev/]]></description>
-    <link><![CDATA[https://tuist.dev/blog/2026/12/19/selective-testing-strategies]]></link>
-    <guid isPermaLink="true"><![CDATA[https://tuist.dev/blog/2026/12/19/selective-testing-strategies]]></guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Don’t Give Your AI Agent the Keys to Your Mac]]></title>
-    <description><![CDATA[https://appforce1.net/blog/]]></description>
-    <link><![CDATA[https://appforce1.net/blog/dont-give-your-ai-agent-the-keys-to-your-mac]]></link>
-    <guid isPermaLink="true"><![CDATA[https://appforce1.net/blog/dont-give-your-ai-agent-the-keys-to-your-mac]]></guid>
-    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 </channel>
