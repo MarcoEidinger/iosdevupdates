@@ -6,7 +6,39 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Thu, 31 Dec 2026 02:16:19 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 12:01:22 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[Customizing GNOME]]></title>
+    <description><![CDATA[https://ignorethecode.net/blog/]]></description>
+    <link><![CDATA[https://ignorethecode.net/blog/2026/12/31/customizing_gnome/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://ignorethecode.net/blog/2026/12/31/customizing_gnome/]]></guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[React Native Re-renders: I Skipped 130 of 131 Rows, and the List Still Did 3x the CPU Work]]></title>
+    <description><![CDATA[https://sairamkotha.hashnode.dev]]></description>
+    <link><![CDATA[https://sairamkotha.hashnode.dev/react-native-re-renders]]></link>
+    <guid isPermaLink="true"><![CDATA[https://sairamkotha.hashnode.dev/react-native-re-renders]]></guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[The sun as a compass]]></title>
+    <description><![CDATA[https://bgezer.com/writing/]]></description>
+    <link><![CDATA[https://bgezer.com/writing/sun-compass/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://bgezer.com/writing/sun-compass/]]></guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Why Coding Agents Lose Memory After /compact: 64,000-Token User Buffers, 16,000-Character Summaries, and Local Transcript Search]]></title>
+    <description><![CDATA[https://yardlet.app/blog/]]></description>
+    <link><![CDATA[https://yardlet.app/blog/coding-agent-compact-memory-claude-code-codex.html]]></link>
+    <guid isPermaLink="true"><![CDATA[https://yardlet.app/blog/coding-agent-compact-memory-claude-code-codex.html]]></guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[Restoring the Missing 8pt layoutMargins in UIKit]]></title>
@@ -29,14 +61,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://deallocatedobjects.com/]]></description>
     <link><![CDATA[https://deallocatedobjects.com/posts/parsing-json-on-gpus-with-prefix-scans]]></link>
     <guid isPermaLink="true"><![CDATA[https://deallocatedobjects.com/posts/parsing-json-on-gpus-with-prefix-scans]]></guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[The Mac I Want is Linux]]></title>
-    <description><![CDATA[https://ignorethecode.net/blog/]]></description>
-    <link><![CDATA[https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/]]></guid>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -97,26 +121,10 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[I Added AI Search to a React Native App. Plain Word Search Still Beat It.]]></title>
-    <description><![CDATA[https://sairamkotha.hashnode.dev]]></description>
-    <link><![CDATA[https://sairamkotha.hashnode.dev/on-device-semantic-search-react-native]]></link>
-    <guid isPermaLink="true"><![CDATA[https://sairamkotha.hashnode.dev/on-device-semantic-search-react-native]]></guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[What your app looks like on iPhone Duo if you change nothing]]></title>
     <description><![CDATA[https://www.appetiteui.com/blog]]></description>
     <link><![CDATA[https://www.appetiteui.com/blog/iphone-duo-app-without-changes]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.appetiteui.com/blog/iphone-duo-app-without-changes]]></guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[An LLM pipeline for property ads: a system design]]></title>
-    <description><![CDATA[https://bgezer.com/writing/]]></description>
-    <link><![CDATA[https://bgezer.com/writing/open-house-system/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://bgezer.com/writing/open-house-system/]]></guid>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -337,14 +345,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[What Burns Your Claude Code Limit: Measuring Each Token Type Separately]]></title>
-    <description><![CDATA[https://yardlet.app/blog/]]></description>
-    <link><![CDATA[https://yardlet.app/blog/claude-code-subscription-limit-tokens-measured.html]]></link>
-    <guid isPermaLink="true"><![CDATA[https://yardlet.app/blog/claude-code-subscription-limit-tokens-measured.html]]></guid>
-    <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[Guideline 1.5: Developer information]]></title>
     <description><![CDATA[https://mpacarroll.github.io/app-review-rescue-site/library/]]></description>
     <link><![CDATA[https://mpacarroll.github.io/app-review-rescue-site/library/guideline-1-5/]]></link>
@@ -405,6 +405,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://racecondition.software/]]></description>
     <link><![CDATA[https://racecondition.software/blog/check-usage/]]></link>
     <guid isPermaLink="true"><![CDATA[https://racecondition.software/blog/check-usage/]]></guid>
+    <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Relearning how to use an iPhone]]></title>
+    <description><![CDATA[https://federiconatali.com/writing]]></description>
+    <link><![CDATA[https://federiconatali.com/writing/relearning-how-to-use-an-iphone]]></link>
+    <guid isPermaLink="true"><![CDATA[https://federiconatali.com/writing/relearning-how-to-use-an-iphone]]></guid>
     <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -478,14 +486,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://treamz.me/blog/genealogy-research-pipeline]]></link>
     <guid isPermaLink="true"><![CDATA[https://treamz.me/blog/genealogy-research-pipeline]]></guid>
     <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Let Your Coding Agent See the Browser Failure Before It Edits Code]]></title>
-    <description><![CDATA[https://hboon.com/]]></description>
-    <link><![CDATA[https://hboon.com/let-your-coding-agent-see-the-browser-failure-before-it-edits-code/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://hboon.com/let-your-coding-agent-see-the-browser-failure-before-it-edits-code/]]></guid>
-    <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 </channel>
