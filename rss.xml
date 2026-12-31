@@ -6,7 +6,47 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Thu, 31 Dec 2026 12:01:22 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 19:46:59 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[▸ How BART Works]]></title>
+    <description><![CDATA[https://deallocatedobjects.com/]]></description>
+    <link><![CDATA[https://deallocatedobjects.com/posts/how-bart-works]]></link>
+    <guid isPermaLink="true"><![CDATA[https://deallocatedobjects.com/posts/how-bart-works]]></guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Upgrading ChatGPT, Gemini, Grok or Claude to $200: Which Gives More Value?]]></title>
+    <description><![CDATA[https://samwize.com]]></description>
+    <link><![CDATA[https://samwize.com/2027/01/01/upgrading-ai-plans-to-200-which-gives-more-value/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://samwize.com/2027/01/01/upgrading-ai-plans-to-200-which-gives-more-value/]]></guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Subscriptions in December 2026]]></title>
+    <description><![CDATA[https://otavio.cc]]></description>
+    <link><![CDATA[https://otavio.cc/posts/subscriptions-in-december-2026]]></link>
+    <guid isPermaLink="true"><![CDATA[https://otavio.cc/posts/subscriptions-in-december-2026]]></guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Safari Adaptive Dark Mode can only whitelist not blacklist websites]]></title>
+    <description><![CDATA[http://lapcatsoftware.com/articles/index.html]]></description>
+    <link><![CDATA[https://lapcatsoftware.com/articles/2026/12/8.html]]></link>
+    <guid isPermaLink="true"><![CDATA[https://lapcatsoftware.com/articles/2026/12/8.html]]></guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Ember 0.1.0: which app is making your computer hot?]]></title>
+    <description><![CDATA[https://yorben.me]]></description>
+    <link><![CDATA[https://yorben.me/ember/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://yorben.me/ember/]]></guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[Customizing GNOME]]></title>
@@ -33,6 +73,22 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[Xcode Taking Up Too Much Space? How I Got 45.5 GB Back]]></title>
+    <description><![CDATA[https://mzeeshan.me/blog]]></description>
+    <link><![CDATA[https://mzeeshan.me/blog/xcode-taking-up-too-much-space]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mzeeshan.me/blog/xcode-taking-up-too-much-space]]></guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[When One Space Changes a Trivia Answer in Swift]]></title>
+    <description><![CDATA[https://www.theswift.dev]]></description>
+    <link><![CDATA[https://www.theswift.dev/posts/match-free-response-answers-in-swift/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/match-free-response-answers-in-swift/]]></guid>
+    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[Why Coding Agents Lose Memory After /compact: 64,000-Token User Buffers, 16,000-Character Summaries, and Local Transcript Search]]></title>
     <description><![CDATA[https://yardlet.app/blog/]]></description>
     <link><![CDATA[https://yardlet.app/blog/coding-agent-compact-memory-claude-code-codex.html]]></link>
@@ -53,14 +109,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://www.neilmacy.co.uk/]]></description>
     <link><![CDATA[https://www.neilmacy.co.uk/blog/apps-i-love-in-2026/]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.neilmacy.co.uk/blog/apps-i-love-in-2026/]]></guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[▸ Parsing JSON On GPUs With Prefix Scans]]></title>
-    <description><![CDATA[https://deallocatedobjects.com/]]></description>
-    <link><![CDATA[https://deallocatedobjects.com/posts/parsing-json-on-gpus-with-prefix-scans]]></link>
-    <guid isPermaLink="true"><![CDATA[https://deallocatedobjects.com/posts/parsing-json-on-gpus-with-prefix-scans]]></guid>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -125,14 +173,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://www.appetiteui.com/blog]]></description>
     <link><![CDATA[https://www.appetiteui.com/blog/iphone-duo-app-without-changes]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.appetiteui.com/blog/iphone-duo-app-without-changes]]></guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[One Repository for Swift, Kotlin and a Coding Agent]]></title>
-    <description><![CDATA[https://www.theswift.dev]]></description>
-    <link><![CDATA[https://www.theswift.dev/posts/one-repository-for-swift-kotlin-and-a-coding-agent/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.theswift.dev/posts/one-repository-for-swift-kotlin-and-a-coding-agent/]]></guid>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -265,22 +305,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[A desktop pet that keeps you studying]]></title>
-    <description><![CDATA[https://yorben.me]]></description>
-    <link><![CDATA[https://yorben.me/desktop-pet/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://yorben.me/desktop-pet/]]></guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Driving My iPhone with Skydive to Test iOS Apps]]></title>
-    <description><![CDATA[https://samwize.com]]></description>
-    <link><![CDATA[https://samwize.com/2026/12/28/driving-my-iphone-with-skydive/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://samwize.com/2026/12/28/driving-my-iphone-with-skydive/]]></guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[What happens when an AI agent makes the wrong decision?]]></title>
     <description><![CDATA[https://www.huzaifasaleem.com/blog]]></description>
     <link><![CDATA[https://www.huzaifasaleem.com/blog/ai-agent-mistakes]]></link>
@@ -350,14 +374,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://mpacarroll.github.io/app-review-rescue-site/library/guideline-1-5/]]></link>
     <guid isPermaLink="true"><![CDATA[https://mpacarroll.github.io/app-review-rescue-site/library/guideline-1-5/]]></guid>
     <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Every WKWebView phones home to Apple]]></title>
-    <description><![CDATA[http://lapcatsoftware.com/articles/index.html]]></description>
-    <link><![CDATA[https://lapcatsoftware.com/articles/2026/12/7.html]]></link>
-    <guid isPermaLink="true"><![CDATA[https://lapcatsoftware.com/articles/2026/12/7.html]]></guid>
-    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 <item>
@@ -470,22 +486,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <link><![CDATA[https://elkraneo.com/phoeve-solstice-helsinki-adelaide/]]></link>
     <guid isPermaLink="true"><![CDATA[https://elkraneo.com/phoeve-solstice-helsinki-adelaide/]]></guid>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[My Year in Sideprojects: 2026]]></title>
-    <description><![CDATA[https://www.swiftjectivec.com/]]></description>
-    <link><![CDATA[https://swiftjectivec.com/My-Year-in-Sideprojects-2026/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://swiftjectivec.com/My-Year-in-Sideprojects-2026/]]></guid>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[A genealogy pipeline that refuses to invent a person]]></title>
-    <description><![CDATA[https://treamz.me/blog/]]></description>
-    <link><![CDATA[https://treamz.me/blog/genealogy-research-pipeline]]></link>
-    <guid isPermaLink="true"><![CDATA[https://treamz.me/blog/genealogy-research-pipeline]]></guid>
-    <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
 </channel>
