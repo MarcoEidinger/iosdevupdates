@@ -6,7 +6,23 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Fri, 01 Jan 2027 18:00:47 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 23:29:28 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[Hammerspoon 2.0]]></title>
+    <description><![CDATA[https://mjtsai.com/blog/]]></description>
+    <link><![CDATA[https://mjtsai.com/blog/2027/01/01/hammerspoon-2-0/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2027/01/01/hammerspoon-2-0/]]></guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[How to change the volume of a Mac with a Windows keyboard]]></title>
+    <description><![CDATA[https://yorben.me]]></description>
+    <link><![CDATA[https://yorben.me/guides/windows-keyboard-on-mac-volume/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://yorben.me/guides/windows-keyboard-on-mac-volume/]]></guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[unkernel]]></title>
@@ -25,10 +41,10 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Free Slidr alternatives for Mac (2027)]]></title>
-    <description><![CDATA[https://yorben.me]]></description>
-    <link><![CDATA[https://yorben.me/guides/slidr-alternatives-mac/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://yorben.me/guides/slidr-alternatives-mac/]]></guid>
+    <title><![CDATA[Keep Two Thoughts Podcast 197 - Starting Again]]></title>
+    <description><![CDATA[https://dimsumthinking.com]]></description>
+    <link><![CDATA[https://dimsumthinking.com/podcast/2027/197StartingAgain.html]]></link>
+    <guid isPermaLink="true"><![CDATA[https://dimsumthinking.com/podcast/2027/197StartingAgain.html]]></guid>
     <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 </item>
 
@@ -65,18 +81,18 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[An old Kindle with a new (weather) job]]></title>
+    <description><![CDATA[https://ldomaradzki.com]]></description>
+    <link><![CDATA[https://ldomaradzki.com/blog/kindle-weather]]></link>
+    <guid isPermaLink="true"><![CDATA[https://ldomaradzki.com/blog/kindle-weather]]></guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[Cloudflare Workers' Surprising Tokens]]></title>
     <description><![CDATA[https://allenpike.com/]]></description>
     <link><![CDATA[https://www.allenpike.com/2026/cloudflare-workers-surprise]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.allenpike.com/2026/cloudflare-workers-surprise]]></guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Unpaid App Store Proceeds]]></title>
-    <description><![CDATA[https://mjtsai.com/blog/]]></description>
-    <link><![CDATA[https://mjtsai.com/blog/2026/12/31/unpaid-app-store-proceeds/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://mjtsai.com/blog/2026/12/31/unpaid-app-store-proceeds/]]></guid>
     <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -101,14 +117,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[http://lapcatsoftware.com/articles/index.html]]></description>
     <link><![CDATA[https://lapcatsoftware.com/articles/2026/12/8.html]]></link>
     <guid isPermaLink="true"><![CDATA[https://lapcatsoftware.com/articles/2026/12/8.html]]></guid>
-    <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[My Habit Tracker Made $1.5 Million. I Tried to Replace It Twice.]]></title>
-    <description><![CDATA[https://sebastianroehl.substack.com/]]></description>
-    <link><![CDATA[https://sebastianroehl.substack.com/p/my-habit-tracker-made-15-million]]></link>
-    <guid isPermaLink="true"><![CDATA[https://sebastianroehl.substack.com/p/my-habit-tracker-made-15-million]]></guid>
     <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -157,14 +165,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://www.neilmacy.co.uk/]]></description>
     <link><![CDATA[https://www.neilmacy.co.uk/blog/apps-i-love-in-2026/]]></link>
     <guid isPermaLink="true"><![CDATA[https://www.neilmacy.co.uk/blog/apps-i-love-in-2026/]]></guid>
-    <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[TAVERN ROUNDUP 2026 🍺]]></title>
-    <description><![CDATA[https://jacobbartlett.substack.com]]></description>
-    <link><![CDATA[https://blog.jacobstechtavern.com/p/tavern-roundup-2026]]></link>
-    <guid isPermaLink="true"><![CDATA[https://blog.jacobstechtavern.com/p/tavern-roundup-2026]]></guid>
     <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
@@ -257,14 +257,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[Newsletter 353 - Wrapped]]></title>
-    <description><![CDATA[https://dimsumthinking.com]]></description>
-    <link><![CDATA[https://dimsumthinking.com/Newsletter/2026/353/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://dimsumthinking.com/Newsletter/2026/353/]]></guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[A CloudKit record got too large, and the public database can't be asked what changed]]></title>
     <description><![CDATA[https://mcmizzle.com/blog/]]></description>
     <link><![CDATA[https://mcmizzle.com/blog/cloudkit-public-database-only-changed-records/]]></link>
@@ -345,14 +337,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
-    <title><![CDATA[pmset: Give Your Mac Working Hours]]></title>
-    <description><![CDATA[https://antongubarenko.substack.com/]]></description>
-    <link><![CDATA[https://antongubarenko.substack.com/p/pmset-give-your-mac-working-hours]]></link>
-    <guid isPermaLink="true"><![CDATA[https://antongubarenko.substack.com/p/pmset-give-your-mac-working-hours]]></guid>
-    <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
     <title><![CDATA[What happens when an AI agent makes the wrong decision?]]></title>
     <description><![CDATA[https://www.huzaifasaleem.com/blog]]></description>
     <link><![CDATA[https://www.huzaifasaleem.com/blog/ai-agent-mistakes]]></link>
@@ -425,6 +409,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 </item>
 
 <item>
+    <title><![CDATA[End Of An Era]]></title>
+    <description><![CDATA[https://www.highcaffeinecontent.com]]></description>
+    <link><![CDATA[https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era]]></guid>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
     <title><![CDATA[undefined]]></title>
     <description><![CDATA[https://ivanthinking.net/tags/ios-development/]]></description>
     <link><![CDATA[https://ivanthinking.net/2026/12/23/been-getting-blocked-by-manual-testing-siri-ai/]]></link>
@@ -485,6 +477,14 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://mackuba.eu]]></description>
     <link><![CDATA[https://mackuba.eu/2026/12/22/atproto-in-practice-xrpc/]]></link>
     <guid isPermaLink="true"><![CDATA[https://mackuba.eu/2026/12/22/atproto-in-practice-xrpc/]]></guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Why Does Xcode Show a Menu at the Top of the Storyboard Inspector?]]></title>
+    <description><![CDATA[https://www.swiftdevjournal.com/]]></description>
+    <link><![CDATA[https://swiftdevjournal.com/posts/storyboard-inspector-pane/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://swiftdevjournal.com/posts/storyboard-inspector-pane/]]></guid>
     <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
