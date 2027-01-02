@@ -6,7 +6,23 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
 <title><![CDATA[iOSDevUpdates]]></title>
 <description><![CDATA[The slightly different feed aggregator powered by the iOS Dev Directory]]></description>
 <link>https://www.iosdevupdates.com/</link>
-<lastBuildDate>Fri, 01 Jan 2027 23:29:28 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 05:11:35 +0000</lastBuildDate>
+
+<item>
+    <title><![CDATA[Agents hide what they are not sure of]]></title>
+    <description><![CDATA[https://bgezer.com/writing/]]></description>
+    <link><![CDATA[https://bgezer.com/writing/agents-hide/]]></link>
+    <guid isPermaLink="true"><![CDATA[https://bgezer.com/writing/agents-hide/]]></guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+</item>
+
+<item>
+    <title><![CDATA[Last call: 25% off Point-Free]]></title>
+    <description><![CDATA[https://www.pointfree.co/blog]]></description>
+    <link><![CDATA[https://www.pointfree.co/blog/posts/247-last-call-25-off-point-free]]></link>
+    <guid isPermaLink="true"><![CDATA[https://www.pointfree.co/blog/posts/247-last-call-25-off-point-free]]></guid>
+    <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+</item>
 
 <item>
     <title><![CDATA[Hammerspoon 2.0]]></title>
@@ -61,14 +77,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://rhonabwy.com/]]></description>
     <link><![CDATA[https://rhonabwy.com/2026/12/31/safely-using-power-tools-agentic-coding-or-otherwise/]]></link>
     <guid isPermaLink="true"><![CDATA[https://rhonabwy.com/2026/12/31/safely-using-power-tools-agentic-coding-or-otherwise/]]></guid>
-    <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[Finding direction from the roads below]]></title>
-    <description><![CDATA[https://bgezer.com/writing/]]></description>
-    <link><![CDATA[https://bgezer.com/writing/roads-below/]]></link>
-    <guid isPermaLink="true"><![CDATA[https://bgezer.com/writing/roads-below/]]></guid>
     <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
 </item>
 
@@ -293,14 +301,6 @@ xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
     <description><![CDATA[https://apps.advoss.de/en/blog.html]]></description>
     <link><![CDATA[https://apps.advoss.de/en/blog/2026/view-photos-on-mac-without-importing.html]]></link>
     <guid isPermaLink="true"><![CDATA[https://apps.advoss.de/en/blog/2026/view-photos-on-mac-without-importing.html]]></guid>
-    <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-</item>
-
-<item>
-    <title><![CDATA[End-of-year sale: 25% off Point-Free]]></title>
-    <description><![CDATA[https://www.pointfree.co/blog]]></description>
-    <link><![CDATA[https://www.pointfree.co/blog/posts/246-end-of-year-sale-25-off-point-free]]></link>
-    <guid isPermaLink="true"><![CDATA[https://www.pointfree.co/blog/posts/246-end-of-year-sale-25-off-point-free]]></guid>
     <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
 </item>
 
